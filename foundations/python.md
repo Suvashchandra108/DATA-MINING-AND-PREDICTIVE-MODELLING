@@ -1,10 +1,10 @@
 # Python for data
 
-You need NumPy for arrays, pandas for tables and Matplotlib for pictures. Open a blank [Google Colab](https://colab.research.google.com/) notebook and type these in: reading code is not practice.
+You need NumPy for arrays, pandas for tables and Matplotlib for pictures. Every box below is live: change the code and press **Run**. Run them from top to bottom, because later boxes use the earlier ones. Reading code is not practice.
 
 ## NumPy: think in whole arrays
 
-```python
+```python run
 import numpy as np
 spend = np.array([1200, 1500, 900, 2100])
 print(spend * 1.05)            # every price up by 5%
@@ -16,7 +16,7 @@ print(spend.mean(), spend.std(ddof=1))   # ddof=1 gives the sample version
 
 ## pandas: the five moves
 
-```python
+```python run
 import pandas as pd
 BASE = "https://raw.githubusercontent.com/Suvashchandra108/DATA-MINING-AND-PREDICTIVE-MODELLING/main/datasets/"
 df = pd.read_csv(BASE + "students.csv")
@@ -32,7 +32,7 @@ Always look at the sorted extremes. That last line exposes the typing errors str
 
 ## Matplotlib: one question for each plot
 
-```python
+```python run
 import matplotlib.pyplot as plt
 fig, ax = plt.subplots(figsize=(6, 4))
 ax.scatter(df["visits_per_week"], df["monthly_spend"], alpha=0.5)
@@ -44,7 +44,7 @@ A plot without axis labels and units earns no marks in this course.
 
 ## scikit-learn: fit, then predict
 
-```python
+```python run
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 d = df.dropna(subset=["monthly_spend"]).query("monthly_spend < 9000")

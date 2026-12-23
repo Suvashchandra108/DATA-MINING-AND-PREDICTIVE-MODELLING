@@ -41,7 +41,7 @@ A convex function has one valley, so descent finds *the* minimum. Least-squares 
 
 ## In Python
 
-```python
+```python run
 w, eta = 0.0, 0.1
 for _ in range(50):
     w -= eta * 2 * (w - 3)

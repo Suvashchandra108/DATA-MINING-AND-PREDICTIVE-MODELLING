@@ -61,6 +61,8 @@
       store = [];
       var codes = [];
       md = md.replace(/^```quiz\n([\s\S]*?)^```/gm, function (_, b) { return hold(quiz(b)); });
+      md = md.replace(/^```python run\n([\s\S]*?)^```/gm, function (_, b) { return hold(CourseStudy.cell(b)); });
+      md = md.replace(/^```challenge\n([\s\S]*?)^```/gm, function (_, b) { return hold(CourseStudy.challenge(b)); });
       md = md.replace(/^```[\s\S]*?^```|`[^`\n]+`/gm, function (c) { codes.push(c); return '@@C' + (codes.length - 1) + '@@'; });
       md = md.replace(/\$\$([\s\S]+?)\$\$/g, function (_, t) { return tex(t, true); });
       md = md.replace(/\$([^\s$](?:[^$\n]*[^\s$])?)\$/g, function (_, t) { return tex(t, false); });
@@ -84,6 +86,7 @@
         t.parentNode.insertBefore(d, t); d.appendChild(t);
       });
       tools();
+      CourseStudy.page();
       window.CourseDemos && window.CourseDemos.mount();
       document.body.classList.toggle('home', /^#\/(\?.*)?$|^$/.test(location.hash));
     });

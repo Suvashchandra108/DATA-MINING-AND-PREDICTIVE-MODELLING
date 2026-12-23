@@ -23,6 +23,8 @@ PREPARE = """() => {
   for (const k in run) s.querySelectorAll(`[data-demo=${k}]`).forEach(d => {
     if (k === 'kmeans') { const v = d.querySelector('svg'), b = v.getBoundingClientRect(); [[.2, .3], [.5, .7], [.8, .3]].forEach(q => v.onclick({ clientX: b.left + q[0] * b.width, clientY: b.top + q[1] * b.height })); }
     for (let i = 0; i < run[k]; i++) d.querySelector('.step').onclick(); });
+  s.querySelectorAll('.askh,.tools,.lang').forEach(x => x.remove());
+  s.querySelectorAll('.py').forEach(d => { const p = document.createElement('pre'), c = document.createElement('code'); c.textContent = d.querySelector('textarea').dataset.start; p.append(c); d.replaceWith(p); });
   const a = [...s.querySelectorAll('.quiz fieldset')].map(f => '<li><b>' + f.querySelector('[data-ok="1"]').innerHTML + '.</b> ' + f.querySelector('.why').dataset.e + '</li>');
   if (a.length) s.insertAdjacentHTML('beforeend', '<h2>Quiz answers</h2><ol>' + a.join('') + '</ol>');
   s.querySelectorAll('.demo').forEach(d => d.insertAdjacentHTML('beforeend', '<p><i>A snapshot. Try the live version on the course website.</i></p>'));
@@ -78,21 +80,31 @@ rows = "\n".join(f"| {m} | {link(f'module-{m}-pack.zip', 'Pack')} | {link(f'modu
 found = "\n".join(f"- {link(f + '.pdf', f.replace('-', ' ').capitalize())}" for f in FOUND)
 (ROOT / "downloads.md").write_text(f"""# Downloads
 
-Study without a connection. A module pack holds the notes, practice questions, both assignments, the lab notebooks and the data they need.
+Study without a connection. The website itself also keeps an offline copy.
 
-## The whole course
+## Offline website
+
+<div id="offline"></div>
+
+After your first visit the pages are saved in your browser. Python boxes work offline once you have run them online. On a phone, choose “Add to Home screen” in the browser menu to open the course like an app.
+
+## Files
+
+A module pack holds the notes, practice questions, both assignments, the lab notebooks and the data they need.
+
+### The whole course
 
 - {link('course-book.pdf', 'Course book, all pages in one PDF')}
 - {link('all-labs.zip', 'All ten lab notebooks with the data')}
 - {link('all-datasets.zip', 'All datasets')}
 
-## One module at a time
+### One module at a time
 
 | Module | Everything (ZIP) | Notes | Practice with answers | Assignment | Assignment |
 |---|---|---|---|---|---|
 {rows}
 
-## Foundations
+### Foundations
 
 {found}
 

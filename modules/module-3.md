@@ -4,6 +4,12 @@ The data is clean. Now we look at it properly, find natural groups of students, 
 
 **Outcomes:** CO3, CO4. **Labs:** [5 and 6](/labs/README.md). **You need:** [Statistics](/foundations/statistics.md), [Calculus](/foundations/calculus.md).
 
+## You have already met this
+
+- A weather app draws last week's temperatures before it predicts tomorrow's. **Look first.**
+- A bank blocks your card after an odd purchase at 3 a.m. in another city. That is **outlier detection**.
+- A flat's rent rises with its area and falls with its distance from the metro. You already think in **multiple regression**.
+
 ## Exploratory data analysis
 
 EDA means looking before modelling. It finds errors, suggests features and checks assumptions. Anscombe's famous quartet has four datasets with nearly identical means, variances, correlations and regression lines. Plotted, one is a line, one a curve, one a line with an outlier, and one a vertical stack. Summaries alone would never tell you.
@@ -48,6 +54,22 @@ Try placing two centres inside the same cloud and watch it struggle.
 **Choosing k.** Plot SSE against $k$ and look for an elbow. Or use the **silhouette**, $s=\frac{b-a}{\max(a,b)}$, where $a$ is the mean distance to a point's own cluster and $b$ to the nearest other one. It is near 1 when well placed and near 0 on a border.
 
 K-means prefers round clusters of similar size, and it needs scaled features.
+
+### How many groups are there really?
+
+```python run
+from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
+from sklearn.preprocessing import StandardScaler
+d = pd.read_csv("datasets/students.csv").drop_duplicates()[["distance_km", "visits_per_week"]].dropna()
+Z = StandardScaler().fit_transform(d)
+noise = np.random.default_rng(0).permuted(Z, axis=0)        # same columns, relationship destroyed
+for k in range(2, 6):
+    s = [silhouette_score(A, KMeans(k, n_init=5, random_state=0).fit_predict(A)) for A in (Z, noise)]
+    print(f"k={k}: real data {s[0]:.2f}, shuffled data {s[1]:.2f}")
+```
+
+**Now change it.** K-means finds “clusters” even in shuffled data. With two groups the real data scores clearly better, so those groups mean something. From k = 3 the gap almost disappears. What would you tell the manager who wants five segments?
 
 ### Hierarchical clustering
 
@@ -95,6 +117,23 @@ Now add distance and waiting time. On the rows where all three are present $R^2$
 $$R^2_{adj}=1-(1-R^2)\frac{n-1}{n-p-1}$$
 
 In multiple regression, $\beta_j$ is the change in $y$ for one unit of $x_j$ *with the other variables held fixed*.
+
+### Fit it, then doubt it
+
+```python run
+from sklearn.linear_model import LinearRegression
+import matplotlib.pyplot as plt
+d = pd.read_csv("datasets/students.csv").drop_duplicates()[["visits_per_week", "monthly_spend"]].dropna().query("monthly_spend < 9000")
+X, y = d[["visits_per_week"]], d["monthly_spend"]
+m = LinearRegression().fit(X, y)
+print(f"spend = {m.intercept_:.0f} + {m.coef_[0]:.0f} x visits,  R2 = {m.score(X, y):.2f}")
+fig, ax = plt.subplots(1, 2, figsize=(9, 3.4))
+ax[0].scatter(X, y, alpha=.3); ax[0].plot(X, m.predict(X), color="crimson"); ax[0].set(xlabel="Visits per week", ylabel="Monthly spend (₹)")
+ax[1].scatter(m.predict(X), y - m.predict(X), alpha=.3); ax[1].axhline(0, color="crimson"); ax[1].set(xlabel="Fitted (₹)", ylabel="Residual (₹)")
+plt.tight_layout(); plt.show()
+```
+
+**Now change it.** Delete `.query("monthly_spend < 9000")` and run it again. What happens to R2, and which plot shows the reason?
 
 ### Assumptions and diagnostics
 
@@ -154,6 +193,21 @@ Always start with a baseline. About 60% of our students do not renew, so "nobody
 
 The rules of Module 2 are also an EDA tool. Turn numeric columns into bands and mine {hostel = yes, visits = high} ⇒ {renewed = yes}. This finds *combinations* that single-variable plots miss. Treat the results as ideas to test on new data, not as conclusions.
 
+## Common mistakes
+
+| Mistake | What goes wrong | Do this instead |
+|---|---|---|
+| Fitting before plotting | A curve or a typing error stays hidden behind a decent R² | Plot first, always |
+| “Significant, so it is important” | With enough rows, a one-rupee effect is significant | Report the size of the effect with its unit |
+| Clustering unscaled data | One column decides everything | Standardise first |
+| Believing clusters because the algorithm returned them | K-means always returns k groups | Compare with shuffled data, and test stability |
+
+## Remember three things
+
+1. A plot takes one minute and can save a month.
+2. A coefficient is an association with the other variables held fixed, not a cause.
+3. A clustering algorithm always answers. You must check whether the question made sense.
+
 ## Key terms
 
 Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
@@ -204,4 +258,4 @@ E: ANOVA is a global test. A post-hoc test finds the pairs.
 2. Our regression has $R^2=0.92$. Name a decision it is good enough for, and one it is not.
 3. An AI-written report says "each visit *causes* ₹264 of extra spending". Rewrite the sentence correctly.
 
-**Next:** [practice questions](/practice/module-3.md), [Assignment 3](/assignments/assignment-3-standard.md), or [Module 4](/modules/module-4.md).
+**Next:** [coding challenges](/challenges.md), [practice questions](/practice/module-3.md), [Assignment 3](/assignments/assignment-3-standard.md), or [Module 4](/modules/module-4.md).

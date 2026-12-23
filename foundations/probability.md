@@ -47,7 +47,7 @@ $$E[X]=\sum_x x\,P(x)\qquad \mathrm{Var}(X)=E[X^2]-E[X]^2$$
 
 ## In Python
 
-```python
+```python run
 import numpy as np
 rng = np.random.default_rng(1)
 fraud = rng.random(1_000_000) < 0.02

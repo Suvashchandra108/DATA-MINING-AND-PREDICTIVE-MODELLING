@@ -4,6 +4,12 @@ Two questions drive this module. Which *students* are alike? And which *items* a
 
 **Outcomes:** CO2, CO4. **Labs:** [3 and 4](/labs/README.md). **You need:** [Probability](/foundations/probability.md).
 
+## You have already met this
+
+- “Customers also bought” on a shopping site is an **association rule**.
+- A music app finds listeners whose playlists **overlap** with yours, and plays you what they liked.
+- A plagiarism checker breaks two essays into short phrases and measures how much the two **sets** share.
+
 ## Similarity and dissimilarity
 
 A similarity is high when objects are alike, often from 0 to 1. A dissimilarity, or distance, is 0 when they are identical. A true **metric** is never negative, is zero only for identical points, is symmetric, and obeys the triangle inequality.
@@ -65,6 +71,22 @@ From our 3,000 orders:
 | masala dosa ⇒ filter coffee | 0.115 | 0.55 | 2.15 |
 
 <div class="demo" data-demo="rules"></div>
+
+### Test any rule on 3,000 orders
+
+```python run
+orders = pd.read_csv("datasets/orders.csv")
+baskets = orders.groupby("order_id")["item"].agg(set)
+def rule(a, b):
+    has_a = baskets.map(lambda s: a in s); has_b = baskets.map(lambda s: b in s)
+    conf = (has_a & has_b).sum() / has_a.sum()
+    print(f"{a} => {b}: support {(has_a & has_b).mean():.3f}, confidence {conf:.2f}, lift {conf / has_b.mean():.2f}")
+rule("samosa", "chai")
+rule("chai", "samosa")
+rule("banana", "filter coffee")
+```
+
+**Now change it.** Two of these lines have the same lift. Which, and why? Then try to find a pair with a lift below 0.8.
 
 ## The Apriori algorithm
 
@@ -130,6 +152,20 @@ For numeric targets use $\text{MAE}=\frac1n\sum|y-\hat y|$, RMSE (which punishes
 
 <div class="demo" data-demo="threshold"></div>
 
+### Why accuracy fools people
+
+```python run
+from sklearn.metrics import accuracy_score, precision_score, recall_score
+rng = np.random.default_rng(0)
+fraud = (rng.random(1000) < 0.02).astype(int)              # about 2% of payments are fraud
+lazy = np.zeros(1000, int)                                 # "never fraud"
+careful = np.where(fraud == 1, rng.random(1000) < .9, rng.random(1000) < .05).astype(int)
+for name, p in [("lazy", lazy), ("careful", careful)]:
+    print(f"{name:8s} accuracy {accuracy_score(fraud, p):.3f}  precision {precision_score(fraud, p, zero_division=0):.2f}  recall {recall_score(fraud, p):.2f}")
+```
+
+**Now change it.** The lazy model has the higher accuracy. Which one would you give to a bank?
+
 ### Model selection
 
 Use three separate roles for data: **training** to fit, **validation** to choose, **test** to report, once. With little data use **k-fold cross-validation**: split into $k$ parts, train on $k-1$, validate on the one left out, rotate and average. Never shuffle a time series for this.
@@ -148,6 +184,21 @@ $$E[(y-\hat f)^2]=\text{bias}^2+\text{variance}+\text{irreducible noise}$$
 |---|---|---|
 | training and validation error both high | underfitting (high bias) | richer model, better features |
 | training error low, validation error high | overfitting (high variance) | more data, simpler model, regularisation |
+
+## Common mistakes
+
+| Mistake | What goes wrong | Do this instead |
+|---|---|---|
+| Reporting confidence without lift | “Everyone who buys samosa buys water” means little if everyone buys water | Always give support, confidence and lift together |
+| Euclidean distance on raw columns | Rupees drown everything else | Scale first |
+| Reading a rule as a cause | Putting chai next to samosa may change nothing | Test the change; do not assume it |
+| Using the test set to choose a model | The final score is no longer honest | Choose on validation data and open the test set once |
+
+## Remember three things
+
+1. Lift tells you whether a rule beats chance.
+2. Apriori is fast because rare things stay rare when you add to them.
+3. Judge a model on data it has never seen, with a measure that fits the cost of mistakes.
 
 ## Key terms
 
@@ -200,4 +251,4 @@ E: The large gap means the model memorised the training data.
 2. Would lowering the minimum support always give better rules?
 3. An AI assistant reports "strong rule, confidence 88%". What two questions do you ask before believing it?
 
-**Next:** [practice questions](/practice/module-2.md), [Assignment 2](/assignments/assignment-2-standard.md), or [Module 3](/modules/module-3.md).
+**Next:** [coding challenges](/challenges.md), [practice questions](/practice/module-2.md), [Assignment 2](/assignments/assignment-2-standard.md), or [Module 3](/modules/module-3.md).

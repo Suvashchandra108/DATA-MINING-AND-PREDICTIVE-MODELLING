@@ -4,6 +4,12 @@ Reviews are text. Parcel pickups have a place and a time. And all of it is about
 
 **Outcomes:** CO2, CO4, CO5. **Lab:** [10](/labs/README.md).
 
+## You have already met this
+
+- Your mail service moves a message to spam by weighing its words. That is **text mining**.
+- A map shows a road in red because many phones there are moving slowly. That is **spatial and temporal mining**.
+- You search for shoes once and see shoes for a month. Who decided that, and did you agree? That is **privacy**.
+
 ## Text mining
 
 A computer cannot average sentences. We must turn text into numbers without losing the meaning.
@@ -46,6 +52,21 @@ Compare documents with cosine similarity, which ignores length. Bag of words for
 
 Inspect the largest weights of your model. If "Tuesday" is a strong negative word, you have learnt something odd about the data, not about language.
 
+### Train a sentiment model and try to fool it
+
+```python run
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+r = pd.read_csv("datasets/reviews.csv")
+model = make_pipeline(TfidfVectorizer(ngram_range=(1, 2)), LogisticRegression()).fit(r["text"], r["sentiment"])
+mine = ["The dosa was fresh and tasty", "The dosa was not good", "Great, cold chai again", "khana accha tha"]
+for t, p in zip(mine, model.predict_proba(mine)[:, 1]):
+    print(f"{p:.0%} positive   {t}")
+```
+
+**Now change it.** Write your own sentences in the list. Sarcasm and Hindi in Roman letters are good attacks. The last one contains no word the model has ever seen.
+
 ## Spatial data mining
 
 Near things tend to be alike. This **spatial autocorrelation** breaks the assumption of independent rows, so random train/test splits are too optimistic. Hold out whole areas.
@@ -83,6 +104,18 @@ Removing names is not enough. Programme, year, hostel and distance together may 
 **Secure processing** means collecting the least you need, encrypting data at rest and in transit, limiting access by role, keeping logs, and deleting on schedule.
 
 **The law in India.** The Digital Personal Data Protection Act, 2023 is built on notice and consent, a stated purpose, collecting only what is needed, correction and erasure, and duties on whoever decides how data is used. Rules under the Act have their own timeline, so check the current position on the ministry's website before any real project.
+
+### Publish a count without exposing anyone
+
+```python run
+rng = np.random.default_rng()
+true_count = 40
+for eps in (10, 1, 0.1):
+    noisy = true_count + rng.laplace(0, 1 / eps, 5)
+    print(f"epsilon {eps:>4}: five possible releases {noisy.round(1)}")
+```
+
+**Now change it.** Run it several times. At which ε would you still trust the number for planning? At which would you feel safe if you were one of the 40?
 
 ## Ethics: bias, fairness, transparency
 
@@ -122,6 +155,21 @@ AI assistants write fluent code and confident prose. Both can be wrong. Use this
 7. **Protect the data.** Never paste personal data into a public tool.
 
 > **Rule for this course.** You may use AI tools. State which one and what for, and be ready to explain every line. Work you cannot explain earns no marks.
+
+## Common mistakes
+
+| Mistake | What goes wrong | Do this instead |
+|---|---|---|
+| Removing *not* as a stop word | “Not good” becomes “good” | Read your stop-word list before using it |
+| “We removed the names, so it is anonymous” | Programme, year and hostel can point to one person | Check the smallest group |
+| Dropping the sensitive column and calling it fair | Other columns act as proxies | Measure results for each group |
+| Trusting fluent AI text | Confident and wrong look the same | Use the seven-point checklist |
+
+## Remember three things
+
+1. Every text-cleaning step can change the meaning.
+2. Privacy is lost through combinations, not only through names.
+3. Choosing a fairness measure is a human decision, and somebody must sign it.
 
 ## Key terms
 
@@ -171,4 +219,4 @@ E: ε is the privacy budget. Spending less of it protects people more.
 2. Translate "the food was okay okay" for a sentiment model. What label would you give it?
 3. Is a fair but less accurate model better? For whom?
 
-**Next:** [practice questions](/practice/module-5.md), [Assignment 5](/assignments/assignment-5-standard.md), then go [beyond the syllabus](/advanced/README.md).
+**Next:** [coding challenges](/challenges.md), [practice questions](/practice/module-5.md), [Assignment 5](/assignments/assignment-5-standard.md), then go [beyond the syllabus](/advanced/README.md).

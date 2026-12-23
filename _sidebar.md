@@ -23,6 +23,7 @@
   - [Algorithm visualiser](/visualiser.md)
   - [Data playground](/playground.md)
 - Practice
+  - [Coding challenges](/challenges.md)
   - [Practice questions](/practice/README.md)
   - [Lab notebooks](/labs/README.md)
   - [Assignments](/assignments/README.md)

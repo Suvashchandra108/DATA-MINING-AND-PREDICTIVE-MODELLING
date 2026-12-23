@@ -4,6 +4,12 @@ The canteen manager hands you `students.csv` and asks who spends the most. The t
 
 **Outcome:** CO1. **Labs:** [1 and 2](/labs/README.md). **You need:** [Statistics](/foundations/statistics.md), [Linear algebra](/foundations/linear-algebra.md).
 
+## You have already met this
+
+- Your payment app says you spent ₹4,200 on food this month. It **aggregated** dozens of payments.
+- A form asks for your age and someone types 2006. That is an **impossible value**, and somebody has to decide what to do with it.
+- Your phone counts steps, and must ignore the shaking of a bus. That is **noise**.
+
 ## Data mining and knowledge discovery
 
 **Data mining** is the extraction of patterns from large amounts of data that are valid, new, useful and understandable. All four words matter. "Customers who buy a veg thali are vegetarian" is valid, but nobody will pay you for it.
@@ -23,6 +29,21 @@ The arrows go backwards too. A strange pattern usually sends you back to cleanin
 **How the field grew.** File processing (1960s) gave way to relational databases and SQL (1970s–80s), then data warehouses and OLAP, and the term *KDD* around 1989. The 1990s brought Apriori and other scalable algorithms, the 2000s web and stream mining, and the 2010s big-data platforms and deep learning. Today AI assistants write much of the code, which makes *checking* results the scarcer skill. That is why CO5 exists.
 
 <div class="demo" data-demo="pipeline"></div>
+
+### See the damage five rows can do
+
+Predict first: how much can five wrong rows out of 600 change a correlation?
+
+```python run
+df = pd.read_csv("datasets/students.csv").drop_duplicates()
+per_visit = df["monthly_spend"] / (4.3 * df["visits_per_week"].replace(0, np.nan))
+clean = df[~(per_visit > 300) | (df["monthly_spend"] < 4871)]
+print("Rows removed:", len(df) - len(clean))
+print("Correlation before:", round(df["visits_per_week"].corr(df["monthly_spend"]), 2))
+print("Correlation after: ", round(clean["visits_per_week"].corr(clean["monthly_spend"]), 2))
+```
+
+**Now change it.** Change 300 to 60 and run it again. Now you are deleting honest customers. How would you notice?
 
 ## Types of data
 
@@ -113,6 +134,18 @@ Distance-based methods (k-NN, K-means) and PCA need scaling. Decision trees do n
 
 One-hot encode nominal values. Map ordinal values to ordered integers. Writing CSE = 1, ECE = 2, Mech = 3 would tell the model that Mech is three times CSE.
 
+### Compare the scalers yourself
+
+```python run
+x = np.array([1200, 1400, 1900, 2200, 2800, 30000])   # the last value has an extra zero
+print("min-max :", ((x - x.min()) / (x.max() - x.min())).round(2))
+print("z-score :", ((x - x.mean()) / x.std()).round(2))
+q1, q3 = np.percentile(x, [25, 75])
+print("robust  :", ((x - np.median(x)) / (q3 - q1)).round(2))
+```
+
+**Now change it.** Replace 30000 by 3000. Which line changes least for the first five students?
+
 ### Discretisation
 
 Turning a continuous value into intervals.
@@ -152,13 +185,28 @@ PCA ignores the target. The direction of greatest variance need not be the one t
 
 If you compute the mean, scaler or best features on *all* the data and split afterwards, the test set has already influenced training, and your score is a fantasy. Put every step in a pipeline:
 
-```python
+```python run
 from sklearn.pipeline import make_pipeline
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import RobustScaler
 from sklearn.linear_model import LogisticRegression
 model = make_pipeline(SimpleImputer(strategy="median"), RobustScaler(), LogisticRegression())
 ```
+
+## Common mistakes
+
+| Mistake | What goes wrong | Do this instead |
+|---|---|---|
+| Filling gaps with 0 | A missing wait becomes the best service of the year | Use the median, and add a “was missing” column if the gap itself may mean something |
+| Deleting every outlier | Your best customers vanish | Ask whether the value is possible before you ask whether it is unusual |
+| Numbering categories 1, 2, 3 | The model believes Mech is three times CSE | One-hot encode nominal data |
+| Scaling before splitting | The test score is too good to be true | Split first, then fit every step on training data |
+
+## Remember three things
+
+1. Look at the data before you compute with it.
+2. An outlier is a question, not an error.
+3. Whatever you learn from the data, learn it from the training part only.
 
 ## Key terms
 
@@ -210,4 +258,4 @@ E: The test set must be treated like future data. You can use what you learnt in
 2. An AI assistant fills all missing values with 0. For which columns in our data is that harmless, and for which is it a disaster?
 3. Would you rather have 1,000 clean rows or 100,000 dirty ones? What does it depend on?
 
-**Next:** [practice questions](/practice/module-1.md), [Assignment 1](/assignments/assignment-1-standard.md), or [Module 2](/modules/module-2.md).
+**Next:** [coding challenges](/challenges.md), [practice questions](/practice/module-1.md), [Assignment 1](/assignments/assignment-1-standard.md), or [Module 2](/modules/module-2.md).

@@ -14,6 +14,7 @@ Five modules, five foundation pages, ten runnable labs and ten assignments, all 
 | `assignments/` | A standard and an advanced assignment for each module |
 | `advanced/` | Optional tracks beyond the syllabus |
 | `datasets/` | Synthetic data and the script that makes it |
+| `challenges.md` | Twelve self-checking coding challenges (no solutions in the repository) |
 | `practice/` | Forty practice questions with answers |
 | `visualiser.md`, `playground.md` | Live demonstrations, and analysis of a visitor's own CSV |
 | `textbooks.md`, `glossary.md` | Chapter guide and key terms |
@@ -38,6 +39,10 @@ Five modules, five foundation pages, ten runnable labs and ten assignments, all 
     ```
 
 **Refresh the downloads after editing.** The PDFs and ZIPs are copies, so they do not change by themselves. Run `pip install playwright && playwright install chromium`, then `python tools/build_downloads.py`, and commit the `downloads` folder. The "Print this page" button always uses the current text.
+
+**Live Python** is a code block that starts with ` ```python run `. It runs in the visitor's browser with [Pyodide](https://pyodide.org), loaded from a public CDN.
+
+**Key terms in Hindi, Kannada and Telugu** are in `assets/terms.js`. They are drafts and need checking by fluent speakers.
 
 **Demonstrations** are drawn by `assets/demos.js` and `assets/visuals.js`. Place one on any page with `<div class="demo" data-demo="pca"></div>`.
 

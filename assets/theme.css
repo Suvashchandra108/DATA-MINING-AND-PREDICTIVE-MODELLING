@@ -104,3 +104,24 @@ body{font-size:11pt;line-height:1.5}.tools,.finish,.demo .after,.demo label,.doc
 .markdown-section{max-width:none;padding:0}.markdown-section h1{font-size:28pt;max-width:none!important}.markdown-section h2{font-size:17pt;margin-top:26px}.markdown-section h3{font-size:13pt}
 h1,h2,h3,h4{break-after:avoid}pre,.demo,.quiz fieldset,tr,.katex-display{break-inside:avoid}
 table{font-size:9.5pt}pre>code{white-space:pre-wrap;font-size:8.8pt}.scroll,.katex-display{overflow:visible}.demo{padding:12px}.demo svg{max-width:13cm;margin:0 auto}.quiz button{border:0;padding:1px 0 1px 14px;font-size:10.5pt;margin:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.py{border:1px solid var(--line);border-left:4px solid var(--turmeric);border-radius:4px;margin:18px 0;background:var(--code)}
+.py textarea{display:block;width:100%;border:0;background:none;color:var(--ink);font:14px/1.6 ui-monospace,Consolas,Menlo,monospace;padding:14px 16px;resize:vertical;white-space:pre;overflow-x:auto;tab-size:4}
+.pybar{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 12px}
+.pybar button{font:600 14.5px Bricolage,sans-serif;padding:7px 14px;border:1px solid var(--leaf);border-radius:4px;background:none;color:var(--leaf);cursor:pointer}
+.pybar .run{background:var(--leaf);color:var(--paper)}.pybar button:disabled{opacity:.45;cursor:default}
+.pyout{padding:0 16px}.pyout:not(:empty){padding-bottom:12px;border-top:1px solid var(--line);padding-top:12px}.pyout p{margin:4px 0;font-family:Bricolage,sans-serif;font-size:15px}
+.pyout .o{margin:0 0 8px;border:0;background:none;font:14px/1.55 ui-monospace,Consolas,Menlo,monospace;overflow-x:auto;white-space:pre}.pyout .bad{color:var(--beet);white-space:pre-wrap}.pyout img{background:#fff;border-radius:4px;display:block;margin:8px 0}
+.checks{list-style:none;padding:0!important;font-family:Bricolage,sans-serif;font-size:15.5px}.checks li{padding:4px 0 4px 26px;position:relative}.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .ok::before{content:"✓";color:var(--leaf)}.checks .no::before{content:"✗";color:var(--beet)}.checks small{display:block;color:var(--soft)}
+.py.solved{border-left-color:var(--leaf)}#solved .bar{height:10px;background:var(--steel);border-radius:2px}#solved .bar i{display:block;height:100%;background:var(--turmeric);border-radius:2px}
+.askh{font:600 13.5px Bricolage,sans-serif;letter-spacing:0;margin-left:12px;padding:3px 9px;border:1px solid var(--line);border-radius:4px;background:none;color:var(--leaf);vertical-align:middle;cursor:pointer}.askh:hover{background:var(--leaf-pale)}
+.tools .askb{background:var(--turmeric);border-color:var(--turmeric);color:#17312a}.tools .askb:hover{background:var(--turmeric);filter:brightness(1.06)}
+.ask{width:min(620px,calc(100vw - 24px));max-height:92vh;overflow:auto;border:0;border-radius:6px;padding:24px;background:var(--paper);color:var(--ink);font-family:Bricolage,sans-serif;font-size:16px;line-height:1.45}
+.ask::backdrop{background:rgba(10,25,20,.55)}.ask h2{margin:0 0 12px;font-size:24px}.ask label{display:block;margin:10px 0;font-weight:600}
+.ask select,.ask textarea{display:block;width:100%;margin-top:4px;font:16px/1.5 Bricolage,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:8px 10px}
+.where{display:flex;flex-wrap:wrap;gap:8px}.where a,.where button,.ask .close{font:600 15px Bricolage,sans-serif;padding:9px 15px;border-radius:4px;border:1px solid var(--leaf);background:var(--leaf);color:var(--paper);text-decoration:none;cursor:pointer}.where button,.ask .close{background:none;color:var(--leaf)}
+.ask .small{font-size:14px;color:var(--soft)}
+.lang{font-family:Bricolage,"Noto Sans",sans-serif;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}.lang p{width:100%;margin:0;font-size:14px;color:var(--soft)}
+.lang button{font:inherit;font-size:15px;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);cursor:pointer}.lang button[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:var(--paper)}
+.tr{display:block;margin-top:5px;padding-top:5px;border-top:1px dashed var(--line);font-family:"Noto Sans","Nirmala UI","Kohinoor Devanagari",sans-serif;line-height:1.6}
+@media print{.askh,.lang,.pybar{display:none!important}}

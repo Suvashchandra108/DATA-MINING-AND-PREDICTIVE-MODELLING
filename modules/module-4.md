@@ -4,6 +4,12 @@ Three predictions the manager needs every week: who will renew a meal plan, how 
 
 **Outcomes:** CO3, CO4. **Labs:** [7, 8 and 9](/labs/README.md). **You need:** Module 3 and [Linear algebra](/foundations/linear-algebra.md).
 
+## You have already met this
+
+- An electricity company plans tomorrow's supply from yesterday, last week and the weather. That is **time-series forecasting**.
+- A film app suggests a film nobody described to it, because people like you enjoyed it. That is **collaborative filtering**.
+- One tired mood explains why you rate the food, the seating and the queue all badly. That is a **latent factor**.
+
 ## Discriminant analysis
 
 Describe what each class looks like, then assign a new point to the class that explains it best. This is Bayes' theorem with a normal distribution for each class.
@@ -29,6 +35,20 @@ With equal priors it would be 7, the midpoint. Because renewers are rarer, the m
 | Boundary | linear | quadratic | linear |
 | Assumes normal features | yes | yes | no |
 | Better when | data is small, classes well separated | covariances differ and data is ample | features are mixed or not normal |
+
+### Move the boundary by changing the prior
+
+```python run
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
+d = pd.read_csv("datasets/students.csv").drop_duplicates()[["visits_per_week", "renewed"]]
+X, y = d[["visits_per_week"]].to_numpy(), d["renewed"]
+for prior in (.2, .4, .6, .8):
+    m = LinearDiscriminantAnalysis(priors=[1 - prior, prior]).fit(X, y)
+    cut = -m.intercept_[0] / m.coef_[0][0]
+    print(f"If {prior:.0%} are expected to renew, predict 'renew' above {cut:.1f} visits a week")
+```
+
+**Now change it.** The data never changes, only the belief you start with. Is that a weakness or a strength?
 
 ## Time series: the vocabulary
 
@@ -92,6 +112,21 @@ Always report the naive forecast. If you cannot beat it, you have nothing. The l
 
 Test on the future only. Shuffling before you split lets the model peek at tomorrow.
 
+### Can you beat “same as last week”?
+
+```python run
+s = pd.read_csv("datasets/daily_sales.csv", parse_dates=["date"]).set_index("date")["meals_sold"]
+test = s[-28:]
+mae = lambda f: round(float(np.abs(np.asarray(f) - test.values).mean()), 1)
+print("Overall mean      ", mae(np.full(28, s[:-28].mean())))
+print("Yesterday's value ", mae(s.shift(1)[-28:]))
+print("Same day last week", mae(s.shift(7)[-28:]))
+last4 = sum(s.shift(7 * k) for k in range(1, 5)) / 4
+print("Mean of 4 weeks   ", mae(last4[-28:]))
+```
+
+**Now change it.** These look one day ahead, except the overall mean, so do not compare them with the 28-day forecasts in the table above. Can you combine yesterday's error with last week's value and do better?
+
 ## Factor analysis
 
 The survey asked nine questions. Did it measure nine things? Factor analysis says that a few hidden (**latent**) factors drive the answers:
@@ -150,6 +185,21 @@ Subtracting each person's mean matters: a 3 from a harsh critic may be praise.
 
 Evaluate predicted ratings with RMSE, and the recommended list with precision@k. The second is closer to what people experience.
 
+## Common mistakes
+
+| Mistake | What goes wrong | Do this instead |
+|---|---|---|
+| Shuffling a time series before splitting | The model sees next week while predicting this week | Train on the past, test on the future |
+| No naive forecast in the report | Nobody can tell whether the model is any good | Always include “same as last week” |
+| Using tomorrow's real weather | It is not available when you must decide | Use only what you will know at that time |
+| Naming factors too confidently | The name is your guess, not an output | Show the loadings next to the name |
+
+## Remember three things
+
+1. In time series, the test set is the future.
+2. If you cannot beat the simplest forecast, use the simplest forecast.
+3. A recommender learns taste from numbers that nobody typed in.
+
 ## Key terms
 
 Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
@@ -199,4 +249,4 @@ E: It needs only the features of the dish. The others suffer from cold start.
 2. The recommender keeps showing fried snacks because they are rated highly. Whose job is it to object?
 3. An AI assistant shuffles a time series before cross-validation and reports an excellent score. Explain the error in two sentences.
 
-**Next:** [practice questions](/practice/module-4.md), [Assignment 4](/assignments/assignment-4-standard.md), or [Module 5](/modules/module-5.md).
+**Next:** [coding challenges](/challenges.md), [practice questions](/practice/module-4.md), [Assignment 4](/assignments/assignment-4-standard.md), or [Module 5](/modules/module-5.md).

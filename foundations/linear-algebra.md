@@ -34,7 +34,7 @@ If $A$ is a covariance matrix, the eigenvector with the largest $\lambda$ is the
 
 ## In Python
 
-```python
+```python run
 import numpy as np
 A = np.array([[2, 1], [1, 2]])
 vals, vecs = np.linalg.eigh(A)   # eigh is for symmetric matrices, smallest eigenvalue first

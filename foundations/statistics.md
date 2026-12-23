@@ -37,7 +37,7 @@ $$\hat y=b_0+b_1x\qquad b_1=\frac{\sum(x_i-\bar x)(y_i-\bar y)}{\sum(x_i-\bar x)
 
 ## In Python
 
-```python
+```python run
 import numpy as np
 x = np.array([2, 4, 6, 8, 10]); y = np.array([5, 7, 10, 11, 15])
 b1, b0 = np.polyfit(x, y, 1)
