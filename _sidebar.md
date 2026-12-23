@@ -1,0 +1,22 @@
+- Start here
+  - [Home](/)
+  - [Syllabus](/syllabus.md)
+  - [Outcomes and NEP 2020](/outcomes.md)
+  - [The canteen datasets](/datasets/README.md)
+- Foundations
+  - [Am I ready?](/foundations/README.md)
+  - [Linear algebra](/foundations/linear-algebra.md)
+  - [Calculus and optimisation](/foundations/calculus.md)
+  - [Probability](/foundations/probability.md)
+  - [Statistics](/foundations/statistics.md)
+  - [Python for data](/foundations/python.md)
+- Modules
+  - [1. Fundamentals and pre-processing](/modules/module-1.md)
+  - [2. Similarity and association rules](/modules/module-2.md)
+  - [3. EDA and predictive modelling](/modules/module-3.md)
+  - [4. Advanced predictive modelling](/modules/module-4.md)
+  - [5. Applications and ethics](/modules/module-5.md)
+- Practice
+  - [Lab notebooks](/labs/README.md)
+  - [Assignments](/assignments/README.md)
+  - [Beyond the syllabus](/advanced/README.md)

@@ -1,0 +1,13 @@
+item,breakfast,spicy_or_fried,drink,rice_meal
+masala dosa,1,1,0,0
+idli,1,0,0,0
+vada,1,1,0,0
+filter coffee,0,0,1,0
+chai,0,0,1,0
+samosa,0,1,0,0
+veg thali,0,0,0,1
+curd rice,0,0,0,1
+lemon rice,0,1,0,1
+buttermilk,0,0,1,0
+banana,0,0,0,0
+egg puff,0,1,0,0

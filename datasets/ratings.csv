@@ -1,0 +1,1206 @@
+student_id,item,rating
+S0001,idli,5
+S0001,curd rice,5
+S0001,lemon rice,3
+S0001,buttermilk,4
+S0002,masala dosa,3
+S0002,vada,1
+S0002,samosa,5
+S0002,curd rice,5
+S0002,buttermilk,4
+S0002,egg puff,1
+S0003,vada,4
+S0003,samosa,5
+S0003,curd rice,5
+S0003,lemon rice,3
+S0003,banana,1
+S0003,egg puff,1
+S0004,masala dosa,2
+S0004,vada,3
+S0004,samosa,5
+S0004,lemon rice,3
+S0004,buttermilk,2
+S0005,masala dosa,3
+S0005,idli,4
+S0005,vada,4
+S0005,samosa,5
+S0005,curd rice,4
+S0005,lemon rice,3
+S0005,buttermilk,3
+S0006,idli,4
+S0006,vada,5
+S0006,filter coffee,3
+S0006,chai,3
+S0006,curd rice,4
+S0006,lemon rice,4
+S0006,buttermilk,3
+S0006,banana,3
+S0006,egg puff,4
+S0007,masala dosa,5
+S0007,idli,4
+S0007,lemon rice,4
+S0007,buttermilk,4
+S0007,egg puff,2
+S0008,idli,4
+S0008,chai,3
+S0008,veg thali,5
+S0008,lemon rice,2
+S0009,masala dosa,4
+S0009,idli,4
+S0009,chai,3
+S0009,veg thali,4
+S0009,curd rice,4
+S0009,egg puff,3
+S0010,idli,4
+S0010,filter coffee,4
+S0010,chai,3
+S0010,veg thali,5
+S0010,lemon rice,2
+S0011,masala dosa,4
+S0011,idli,4
+S0011,filter coffee,4
+S0011,lemon rice,3
+S0012,masala dosa,4
+S0012,idli,5
+S0012,vada,1
+S0012,filter coffee,4
+S0012,chai,4
+S0012,veg thali,4
+S0012,buttermilk,4
+S0012,banana,5
+S0013,masala dosa,3
+S0013,veg thali,2
+S0013,curd rice,2
+S0013,lemon rice,3
+S0013,buttermilk,3
+S0013,banana,5
+S0014,chai,3
+S0014,samosa,3
+S0014,veg thali,3
+S0014,buttermilk,3
+S0014,banana,5
+S0015,masala dosa,4
+S0015,filter coffee,4
+S0015,samosa,2
+S0015,veg thali,4
+S0015,curd rice,1
+S0015,buttermilk,3
+S0015,banana,5
+S0015,egg puff,4
+S0016,idli,4
+S0016,samosa,3
+S0016,veg thali,1
+S0016,curd rice,4
+S0016,lemon rice,4
+S0016,banana,4
+S0016,egg puff,4
+S0017,masala dosa,2
+S0017,idli,5
+S0017,chai,5
+S0017,samosa,4
+S0017,veg thali,5
+S0017,curd rice,1
+S0017,lemon rice,3
+S0017,buttermilk,3
+S0017,egg puff,4
+S0018,samosa,5
+S0018,lemon rice,3
+S0018,buttermilk,4
+S0018,banana,3
+S0019,idli,4
+S0019,filter coffee,5
+S0019,chai,4
+S0019,curd rice,5
+S0019,banana,3
+S0020,vada,5
+S0020,filter coffee,5
+S0020,samosa,4
+S0020,buttermilk,3
+S0020,egg puff,3
+S0021,masala dosa,3
+S0021,vada,3
+S0021,samosa,5
+S0021,veg thali,5
+S0021,buttermilk,4
+S0022,vada,3
+S0022,chai,2
+S0022,samosa,3
+S0022,veg thali,3
+S0022,curd rice,3
+S0022,buttermilk,2
+S0023,masala dosa,3
+S0023,samosa,3
+S0023,veg thali,4
+S0023,lemon rice,4
+S0023,buttermilk,2
+S0023,banana,5
+S0024,masala dosa,3
+S0024,banana,5
+S0024,egg puff,3
+S0025,vada,3
+S0025,samosa,4
+S0025,veg thali,4
+S0025,curd rice,5
+S0025,lemon rice,2
+S0025,egg puff,1
+S0026,vada,1
+S0026,filter coffee,3
+S0026,veg thali,5
+S0026,curd rice,2
+S0026,lemon rice,2
+S0027,vada,4
+S0027,filter coffee,4
+S0027,chai,3
+S0027,samosa,4
+S0027,veg thali,3
+S0027,banana,4
+S0027,egg puff,2
+S0028,idli,4
+S0028,filter coffee,4
+S0028,chai,4
+S0028,samosa,4
+S0028,curd rice,5
+S0028,lemon rice,4
+S0028,banana,5
+S0028,egg puff,4
+S0029,filter coffee,4
+S0029,veg thali,3
+S0029,lemon rice,3
+S0029,buttermilk,4
+S0029,banana,4
+S0030,buttermilk,3
+S0030,banana,5
+S0031,masala dosa,2
+S0031,vada,2
+S0031,filter coffee,4
+S0031,chai,4
+S0031,samosa,5
+S0031,veg thali,4
+S0031,lemon rice,3
+S0031,egg puff,3
+S0032,masala dosa,4
+S0032,filter coffee,4
+S0032,samosa,3
+S0032,veg thali,4
+S0032,curd rice,2
+S0032,lemon rice,4
+S0033,masala dosa,5
+S0033,idli,4
+S0033,filter coffee,3
+S0033,chai,3
+S0033,lemon rice,4
+S0033,banana,5
+S0034,idli,3
+S0034,chai,2
+S0034,samosa,3
+S0034,curd rice,4
+S0035,masala dosa,4
+S0035,idli,3
+S0035,samosa,4
+S0035,veg thali,1
+S0035,curd rice,5
+S0035,egg puff,2
+S0036,masala dosa,3
+S0036,idli,5
+S0036,filter coffee,4
+S0036,chai,4
+S0036,lemon rice,3
+S0036,buttermilk,4
+S0036,banana,4
+S0037,idli,4
+S0037,vada,4
+S0037,samosa,5
+S0037,veg thali,5
+S0037,lemon rice,2
+S0037,egg puff,1
+S0038,chai,3
+S0038,samosa,3
+S0038,veg thali,3
+S0039,masala dosa,3
+S0039,idli,5
+S0039,filter coffee,4
+S0039,samosa,4
+S0039,veg thali,4
+S0039,curd rice,4
+S0039,lemon rice,4
+S0039,buttermilk,3
+S0039,egg puff,3
+S0040,chai,4
+S0040,veg thali,4
+S0040,curd rice,3
+S0040,lemon rice,3
+S0040,buttermilk,2
+S0040,egg puff,4
+S0041,lemon rice,4
+S0041,banana,5
+S0042,idli,4
+S0042,chai,3
+S0042,veg thali,2
+S0042,curd rice,3
+S0042,lemon rice,3
+S0042,egg puff,3
+S0043,masala dosa,3
+S0043,chai,2
+S0043,veg thali,3
+S0043,curd rice,4
+S0043,lemon rice,4
+S0043,buttermilk,2
+S0043,egg puff,5
+S0044,masala dosa,3
+S0044,idli,4
+S0044,chai,5
+S0044,samosa,4
+S0044,veg thali,5
+S0045,masala dosa,3
+S0045,chai,3
+S0045,veg thali,5
+S0045,lemon rice,3
+S0046,masala dosa,5
+S0046,idli,4
+S0046,vada,5
+S0046,samosa,4
+S0046,buttermilk,4
+S0046,egg puff,4
+S0047,masala dosa,3
+S0047,idli,4
+S0047,filter coffee,4
+S0047,chai,1
+S0047,samosa,4
+S0047,curd rice,5
+S0047,buttermilk,2
+S0047,egg puff,3
+S0048,filter coffee,4
+S0048,samosa,4
+S0049,masala dosa,4
+S0049,idli,4
+S0049,filter coffee,5
+S0049,samosa,5
+S0049,veg thali,4
+S0049,banana,3
+S0049,egg puff,3
+S0050,masala dosa,4
+S0050,idli,4
+S0050,filter coffee,4
+S0050,chai,4
+S0050,veg thali,3
+S0050,curd rice,3
+S0050,buttermilk,4
+S0051,masala dosa,2
+S0051,idli,4
+S0051,vada,1
+S0051,chai,3
+S0051,buttermilk,3
+S0051,egg puff,2
+S0052,masala dosa,3
+S0052,vada,1
+S0052,chai,3
+S0052,samosa,3
+S0052,lemon rice,2
+S0052,banana,3
+S0053,curd rice,1
+S0053,buttermilk,3
+S0053,banana,5
+S0053,egg puff,5
+S0054,masala dosa,2
+S0054,filter coffee,4
+S0054,chai,4
+S0054,banana,3
+S0055,masala dosa,4
+S0055,idli,3
+S0055,vada,3
+S0055,filter coffee,5
+S0055,curd rice,5
+S0055,lemon rice,3
+S0055,banana,3
+S0055,egg puff,1
+S0056,masala dosa,3
+S0056,idli,5
+S0056,vada,3
+S0056,chai,4
+S0056,samosa,4
+S0056,veg thali,4
+S0056,buttermilk,2
+S0056,banana,5
+S0056,egg puff,5
+S0057,masala dosa,4
+S0057,vada,4
+S0057,filter coffee,2
+S0057,samosa,3
+S0057,lemon rice,3
+S0057,buttermilk,3
+S0057,banana,5
+S0057,egg puff,5
+S0058,idli,4
+S0058,vada,5
+S0058,chai,2
+S0058,samosa,5
+S0058,curd rice,5
+S0058,lemon rice,4
+S0058,buttermilk,2
+S0058,egg puff,4
+S0059,idli,4
+S0059,vada,5
+S0059,filter coffee,4
+S0059,chai,4
+S0059,samosa,4
+S0059,veg thali,3
+S0059,curd rice,2
+S0059,lemon rice,4
+S0060,samosa,4
+S0061,idli,3
+S0061,vada,1
+S0061,chai,3
+S0061,samosa,5
+S0061,veg thali,5
+S0062,masala dosa,5
+S0062,idli,4
+S0062,chai,4
+S0062,samosa,2
+S0062,curd rice,2
+S0062,egg puff,3
+S0063,masala dosa,2
+S0063,idli,4
+S0063,vada,2
+S0063,chai,3
+S0063,curd rice,3
+S0063,buttermilk,3
+S0064,masala dosa,4
+S0064,idli,3
+S0064,vada,5
+S0064,filter coffee,4
+S0064,chai,3
+S0064,samosa,4
+S0064,veg thali,3
+S0064,curd rice,5
+S0064,lemon rice,3
+S0064,banana,2
+S0065,masala dosa,2
+S0065,idli,4
+S0065,vada,3
+S0065,curd rice,3
+S0065,lemon rice,4
+S0065,banana,4
+S0065,egg puff,4
+S0066,masala dosa,4
+S0066,filter coffee,4
+S0066,chai,3
+S0066,veg thali,4
+S0066,curd rice,4
+S0066,lemon rice,4
+S0067,idli,4
+S0067,vada,2
+S0067,filter coffee,4
+S0067,samosa,4
+S0067,veg thali,4
+S0067,buttermilk,3
+S0067,banana,3
+S0068,vada,1
+S0068,filter coffee,4
+S0068,chai,4
+S0068,samosa,5
+S0068,curd rice,5
+S0068,buttermilk,4
+S0068,banana,3
+S0068,egg puff,1
+S0069,idli,5
+S0069,vada,2
+S0069,filter coffee,4
+S0069,curd rice,3
+S0069,banana,5
+S0070,filter coffee,3
+S0070,lemon rice,3
+S0070,banana,4
+S0071,masala dosa,4
+S0071,vada,2
+S0071,filter coffee,4
+S0071,chai,4
+S0071,veg thali,4
+S0071,lemon rice,3
+S0071,buttermilk,4
+S0072,masala dosa,4
+S0072,vada,3
+S0072,chai,3
+S0072,veg thali,3
+S0072,lemon rice,3
+S0072,banana,4
+S0072,egg puff,3
+S0073,masala dosa,4
+S0073,idli,5
+S0073,vada,5
+S0073,veg thali,3
+S0073,curd rice,3
+S0073,buttermilk,2
+S0073,banana,5
+S0073,egg puff,5
+S0074,idli,3
+S0074,filter coffee,4
+S0074,lemon rice,3
+S0074,banana,4
+S0074,egg puff,2
+S0075,masala dosa,3
+S0075,vada,1
+S0075,chai,4
+S0075,samosa,5
+S0075,buttermilk,5
+S0076,masala dosa,3
+S0076,idli,4
+S0076,filter coffee,4
+S0076,samosa,4
+S0076,lemon rice,3
+S0076,buttermilk,3
+S0077,idli,4
+S0077,vada,2
+S0077,filter coffee,3
+S0077,veg thali,4
+S0077,buttermilk,3
+S0077,banana,4
+S0078,masala dosa,3
+S0078,idli,4
+S0078,filter coffee,2
+S0078,chai,3
+S0078,veg thali,3
+S0078,curd rice,2
+S0078,lemon rice,3
+S0078,buttermilk,3
+S0078,banana,5
+S0078,egg puff,3
+S0079,idli,5
+S0079,vada,2
+S0079,filter coffee,3
+S0079,samosa,3
+S0079,veg thali,4
+S0079,curd rice,3
+S0079,lemon rice,3
+S0079,banana,4
+S0080,vada,5
+S0080,samosa,3
+S0080,curd rice,3
+S0080,egg puff,4
+S0081,vada,3
+S0081,samosa,3
+S0081,curd rice,3
+S0081,lemon rice,3
+S0081,egg puff,3
+S0082,filter coffee,3
+S0082,veg thali,4
+S0082,curd rice,4
+S0082,buttermilk,2
+S0082,egg puff,5
+S0083,idli,5
+S0083,vada,3
+S0083,filter coffee,4
+S0083,chai,4
+S0083,samosa,4
+S0083,veg thali,5
+S0083,buttermilk,4
+S0083,egg puff,3
+S0084,idli,4
+S0084,filter coffee,4
+S0084,chai,4
+S0084,curd rice,3
+S0084,buttermilk,3
+S0084,banana,4
+S0085,vada,5
+S0085,filter coffee,3
+S0085,chai,3
+S0085,lemon rice,3
+S0085,banana,5
+S0085,egg puff,4
+S0086,idli,4
+S0086,samosa,5
+S0086,veg thali,5
+S0087,vada,2
+S0087,chai,3
+S0087,lemon rice,3
+S0088,idli,4
+S0088,filter coffee,3
+S0088,chai,4
+S0088,lemon rice,4
+S0088,buttermilk,3
+S0089,masala dosa,1
+S0089,idli,4
+S0089,lemon rice,2
+S0089,egg puff,2
+S0090,idli,4
+S0090,filter coffee,4
+S0090,chai,4
+S0090,samosa,4
+S0090,veg thali,3
+S0090,curd rice,4
+S0090,buttermilk,3
+S0090,egg puff,3
+S0091,idli,3
+S0091,vada,5
+S0091,chai,2
+S0091,veg thali,2
+S0091,curd rice,5
+S0091,lemon rice,3
+S0091,buttermilk,2
+S0091,banana,2
+S0091,egg puff,3
+S0092,masala dosa,3
+S0092,idli,4
+S0092,samosa,4
+S0092,curd rice,1
+S0092,lemon rice,3
+S0092,banana,5
+S0092,egg puff,4
+S0093,masala dosa,2
+S0093,samosa,3
+S0093,curd rice,1
+S0093,lemon rice,2
+S0093,egg puff,3
+S0094,masala dosa,3
+S0094,vada,3
+S0094,chai,3
+S0094,samosa,4
+S0094,lemon rice,3
+S0094,egg puff,2
+S0095,filter coffee,3
+S0095,chai,4
+S0095,samosa,4
+S0095,veg thali,3
+S0095,buttermilk,3
+S0095,banana,5
+S0096,idli,4
+S0096,vada,1
+S0096,filter coffee,3
+S0096,chai,3
+S0096,veg thali,4
+S0096,lemon rice,2
+S0096,banana,4
+S0097,masala dosa,3
+S0097,chai,4
+S0097,veg thali,5
+S0097,banana,4
+S0098,idli,4
+S0098,vada,5
+S0098,filter coffee,4
+S0098,veg thali,2
+S0098,banana,5
+S0099,idli,3
+S0099,samosa,4
+S0099,curd rice,4
+S0099,banana,3
+S0099,egg puff,3
+S0100,masala dosa,3
+S0100,idli,3
+S0100,vada,2
+S0100,chai,3
+S0100,curd rice,2
+S0100,lemon rice,2
+S0101,filter coffee,3
+S0101,chai,3
+S0101,samosa,4
+S0101,veg thali,5
+S0101,lemon rice,2
+S0101,banana,4
+S0102,masala dosa,4
+S0102,vada,3
+S0102,filter coffee,3
+S0102,chai,4
+S0102,curd rice,1
+S0102,buttermilk,3
+S0103,vada,2
+S0103,filter coffee,4
+S0103,samosa,4
+S0103,banana,3
+S0104,vada,5
+S0104,filter coffee,4
+S0104,banana,5
+S0105,masala dosa,3
+S0105,idli,4
+S0105,filter coffee,4
+S0105,chai,4
+S0105,samosa,4
+S0105,veg thali,4
+S0105,lemon rice,3
+S0105,buttermilk,2
+S0105,banana,3
+S0106,masala dosa,3
+S0106,veg thali,3
+S0106,lemon rice,3
+S0106,banana,2
+S0106,egg puff,2
+S0107,chai,4
+S0107,samosa,5
+S0107,veg thali,4
+S0107,lemon rice,3
+S0107,buttermilk,2
+S0108,idli,4
+S0108,samosa,5
+S0108,curd rice,5
+S0108,lemon rice,3
+S0109,masala dosa,3
+S0109,idli,4
+S0109,vada,1
+S0109,filter coffee,3
+S0109,curd rice,2
+S0109,banana,4
+S0110,masala dosa,2
+S0110,filter coffee,3
+S0110,chai,3
+S0110,veg thali,4
+S0110,curd rice,4
+S0110,lemon rice,3
+S0110,banana,3
+S0110,egg puff,3
+S0111,masala dosa,4
+S0111,idli,4
+S0111,filter coffee,3
+S0111,banana,5
+S0111,egg puff,2
+S0112,masala dosa,3
+S0112,filter coffee,3
+S0112,samosa,5
+S0112,veg thali,4
+S0112,curd rice,5
+S0112,buttermilk,3
+S0113,masala dosa,2
+S0113,idli,5
+S0113,vada,2
+S0113,samosa,5
+S0113,curd rice,4
+S0113,egg puff,4
+S0114,idli,5
+S0114,vada,3
+S0114,chai,4
+S0114,samosa,3
+S0114,veg thali,4
+S0114,curd rice,1
+S0114,buttermilk,3
+S0114,banana,5
+S0115,filter coffee,4
+S0115,chai,4
+S0115,samosa,2
+S0115,curd rice,1
+S0115,banana,5
+S0115,egg puff,4
+S0116,vada,4
+S0116,filter coffee,3
+S0116,samosa,3
+S0116,banana,5
+S0116,egg puff,4
+S0117,masala dosa,3
+S0117,idli,4
+S0117,vada,4
+S0117,chai,3
+S0117,veg thali,3
+S0117,curd rice,2
+S0117,lemon rice,3
+S0117,egg puff,5
+S0118,masala dosa,4
+S0118,idli,4
+S0118,vada,3
+S0118,filter coffee,4
+S0118,chai,4
+S0118,veg thali,4
+S0118,curd rice,3
+S0118,buttermilk,4
+S0119,masala dosa,5
+S0119,veg thali,2
+S0119,curd rice,2
+S0120,idli,4
+S0120,vada,5
+S0120,veg thali,1
+S0120,buttermilk,3
+S0121,masala dosa,4
+S0121,idli,5
+S0121,chai,5
+S0121,samosa,4
+S0121,curd rice,2
+S0121,buttermilk,4
+S0121,banana,5
+S0122,masala dosa,4
+S0122,veg thali,5
+S0122,banana,3
+S0123,idli,5
+S0123,vada,3
+S0123,filter coffee,4
+S0123,lemon rice,3
+S0123,buttermilk,3
+S0123,banana,5
+S0123,egg puff,4
+S0124,vada,5
+S0124,filter coffee,4
+S0124,samosa,3
+S0124,veg thali,2
+S0124,curd rice,4
+S0124,lemon rice,5
+S0124,buttermilk,4
+S0124,banana,5
+S0125,idli,4
+S0125,vada,2
+S0125,filter coffee,4
+S0125,veg thali,5
+S0125,banana,5
+S0126,masala dosa,4
+S0126,idli,3
+S0126,vada,4
+S0126,filter coffee,4
+S0126,chai,2
+S0126,samosa,4
+S0126,veg thali,2
+S0126,curd rice,5
+S0126,lemon rice,3
+S0126,egg puff,1
+S0127,chai,3
+S0127,curd rice,3
+S0127,buttermilk,1
+S0127,banana,3
+S0128,masala dosa,3
+S0128,idli,5
+S0128,vada,5
+S0128,veg thali,3
+S0128,curd rice,3
+S0128,lemon rice,5
+S0128,buttermilk,2
+S0128,banana,5
+S0129,idli,4
+S0129,vada,5
+S0129,chai,3
+S0129,veg thali,2
+S0129,curd rice,5
+S0129,buttermilk,3
+S0129,egg puff,3
+S0130,masala dosa,2
+S0130,idli,4
+S0130,veg thali,4
+S0130,curd rice,5
+S0130,lemon rice,2
+S0130,buttermilk,4
+S0130,banana,2
+S0130,egg puff,1
+S0131,masala dosa,3
+S0131,vada,5
+S0131,chai,3
+S0131,samosa,4
+S0131,veg thali,3
+S0131,curd rice,4
+S0131,lemon rice,3
+S0131,buttermilk,2
+S0131,egg puff,4
+S0132,idli,5
+S0132,vada,5
+S0132,filter coffee,4
+S0132,chai,3
+S0132,veg thali,3
+S0132,lemon rice,4
+S0132,buttermilk,4
+S0132,egg puff,4
+S0133,masala dosa,4
+S0133,filter coffee,3
+S0133,chai,2
+S0133,samosa,3
+S0133,veg thali,2
+S0133,curd rice,4
+S0133,banana,3
+S0134,vada,3
+S0134,buttermilk,3
+S0134,egg puff,2
+S0135,vada,3
+S0135,chai,4
+S0135,curd rice,5
+S0135,buttermilk,3
+S0135,egg puff,3
+S0136,idli,4
+S0136,filter coffee,3
+S0136,chai,3
+S0136,veg thali,2
+S0136,curd rice,5
+S0136,buttermilk,2
+S0136,egg puff,4
+S0137,curd rice,3
+S0137,buttermilk,4
+S0137,banana,5
+S0137,egg puff,2
+S0138,idli,5
+S0138,vada,1
+S0138,filter coffee,4
+S0138,chai,4
+S0138,samosa,4
+S0138,curd rice,2
+S0138,lemon rice,2
+S0138,buttermilk,4
+S0138,banana,4
+S0139,masala dosa,3
+S0139,idli,3
+S0139,chai,3
+S0139,samosa,4
+S0139,egg puff,3
+S0140,masala dosa,4
+S0140,vada,4
+S0140,filter coffee,3
+S0140,lemon rice,4
+S0140,buttermilk,4
+S0140,banana,5
+S0141,vada,3
+S0141,filter coffee,5
+S0141,samosa,5
+S0141,veg thali,4
+S0141,curd rice,5
+S0141,lemon rice,3
+S0141,banana,2
+S0141,egg puff,1
+S0142,masala dosa,5
+S0142,idli,4
+S0142,vada,4
+S0142,filter coffee,4
+S0142,lemon rice,3
+S0142,buttermilk,4
+S0142,egg puff,3
+S0143,vada,5
+S0143,filter coffee,4
+S0143,chai,3
+S0143,samosa,3
+S0143,lemon rice,4
+S0143,buttermilk,4
+S0143,banana,4
+S0144,samosa,5
+S0144,veg thali,5
+S0144,curd rice,5
+S0144,banana,3
+S0144,egg puff,2
+S0145,masala dosa,5
+S0145,idli,4
+S0145,filter coffee,4
+S0145,samosa,4
+S0145,veg thali,3
+S0145,curd rice,5
+S0145,buttermilk,3
+S0145,banana,4
+S0146,masala dosa,3
+S0146,idli,4
+S0146,filter coffee,3
+S0146,samosa,3
+S0146,veg thali,5
+S0146,curd rice,1
+S0146,lemon rice,3
+S0146,buttermilk,2
+S0146,banana,5
+S0147,masala dosa,5
+S0147,idli,5
+S0147,filter coffee,4
+S0147,chai,5
+S0147,veg thali,4
+S0147,curd rice,2
+S0147,lemon rice,5
+S0147,banana,5
+S0148,vada,2
+S0148,curd rice,2
+S0149,masala dosa,2
+S0149,idli,4
+S0149,vada,1
+S0149,chai,4
+S0149,samosa,4
+S0149,veg thali,5
+S0149,curd rice,3
+S0149,lemon rice,3
+S0149,banana,4
+S0149,egg puff,3
+S0150,masala dosa,4
+S0150,idli,4
+S0150,lemon rice,3
+S0150,egg puff,4
+S0151,masala dosa,3
+S0151,idli,4
+S0151,vada,4
+S0151,veg thali,4
+S0152,masala dosa,5
+S0152,idli,5
+S0152,filter coffee,3
+S0152,chai,3
+S0152,veg thali,3
+S0152,curd rice,3
+S0152,lemon rice,4
+S0152,buttermilk,3
+S0153,idli,4
+S0153,chai,2
+S0153,samosa,5
+S0153,veg thali,3
+S0153,lemon rice,3
+S0153,buttermilk,3
+S0153,banana,2
+S0153,egg puff,4
+S0154,masala dosa,3
+S0154,idli,3
+S0154,vada,4
+S0154,chai,2
+S0154,curd rice,4
+S0154,lemon rice,3
+S0154,buttermilk,3
+S0154,egg puff,3
+S0155,masala dosa,3
+S0156,masala dosa,5
+S0156,idli,4
+S0156,vada,3
+S0156,filter coffee,4
+S0156,chai,4
+S0156,samosa,4
+S0156,buttermilk,4
+S0157,masala dosa,3
+S0157,vada,3
+S0157,curd rice,3
+S0157,lemon rice,3
+S0157,buttermilk,2
+S0157,egg puff,4
+S0158,masala dosa,3
+S0158,vada,1
+S0158,filter coffee,4
+S0158,chai,4
+S0158,veg thali,5
+S0158,buttermilk,4
+S0159,filter coffee,4
+S0159,samosa,4
+S0159,curd rice,4
+S0159,lemon rice,3
+S0159,buttermilk,4
+S0159,egg puff,2
+S0160,idli,4
+S0160,filter coffee,4
+S0160,lemon rice,3
+S0161,idli,4
+S0161,chai,2
+S0161,samosa,3
+S0161,lemon rice,4
+S0161,buttermilk,2
+S0161,banana,5
+S0161,egg puff,5
+S0162,masala dosa,5
+S0162,vada,5
+S0162,chai,2
+S0162,veg thali,2
+S0162,curd rice,4
+S0162,lemon rice,4
+S0162,banana,3
+S0163,idli,4
+S0163,filter coffee,4
+S0163,chai,3
+S0163,veg thali,3
+S0163,curd rice,5
+S0163,lemon rice,3
+S0163,egg puff,3
+S0164,masala dosa,4
+S0164,chai,4
+S0164,samosa,5
+S0164,curd rice,5
+S0164,banana,3
+S0164,egg puff,2
+S0165,masala dosa,4
+S0165,idli,3
+S0165,curd rice,4
+S0165,buttermilk,4
+S0166,vada,4
+S0166,filter coffee,3
+S0166,chai,3
+S0166,lemon rice,3
+S0166,buttermilk,3
+S0167,masala dosa,5
+S0167,idli,4
+S0167,vada,5
+S0167,veg thali,1
+S0167,curd rice,2
+S0167,banana,5
+S0167,egg puff,3
+S0168,idli,4
+S0168,samosa,4
+S0168,curd rice,5
+S0168,buttermilk,3
+S0169,idli,3
+S0169,filter coffee,3
+S0169,veg thali,5
+S0169,buttermilk,3
+S0170,masala dosa,5
+S0170,idli,4
+S0170,chai,3
+S0170,curd rice,1
+S0170,buttermilk,4
+S0170,banana,5
+S0170,egg puff,4
+S0171,filter coffee,4
+S0171,chai,4
+S0171,veg thali,5
+S0171,curd rice,5
+S0171,lemon rice,4
+S0171,buttermilk,4
+S0171,egg puff,2
+S0172,masala dosa,4
+S0172,filter coffee,4
+S0172,chai,3
+S0172,curd rice,5
+S0173,masala dosa,2
+S0173,idli,4
+S0173,vada,3
+S0173,chai,3
+S0173,buttermilk,3
+S0173,banana,2
+S0174,idli,5
+S0174,vada,2
+S0174,veg thali,5
+S0174,buttermilk,4
+S0174,banana,4
+S0175,idli,5
+S0175,filter coffee,5
+S0175,samosa,3
+S0175,veg thali,5
+S0175,lemon rice,3
+S0175,buttermilk,3
+S0175,egg puff,4
+S0176,masala dosa,4
+S0176,idli,4
+S0176,vada,1
+S0176,chai,4
+S0176,samosa,1
+S0176,veg thali,4
+S0176,curd rice,1
+S0176,banana,5
+S0177,filter coffee,4
+S0177,chai,4
+S0177,veg thali,5
+S0177,curd rice,3
+S0177,lemon rice,3
+S0177,banana,4
+S0177,egg puff,3
+S0178,vada,5
+S0178,filter coffee,5
+S0178,veg thali,3
+S0178,curd rice,3
+S0178,lemon rice,4
+S0178,buttermilk,5
+S0178,banana,5
+S0179,masala dosa,3
+S0179,chai,3
+S0179,samosa,4
+S0179,curd rice,4
+S0179,lemon rice,3
+S0179,egg puff,3
+S0180,masala dosa,4
+S0180,filter coffee,3
+S0180,chai,2
+S0180,curd rice,4
+S0181,idli,4
+S0181,vada,2
+S0181,filter coffee,4
+S0181,chai,4
+S0181,lemon rice,3
+S0182,idli,4
+S0182,vada,1
+S0182,filter coffee,3
+S0182,chai,4
+S0182,veg thali,5
+S0182,curd rice,2
+S0182,lemon rice,3
+S0182,buttermilk,3
+S0182,banana,5
+S0182,egg puff,4
+S0183,masala dosa,3
+S0183,idli,4
+S0183,vada,1
+S0183,filter coffee,4
+S0183,chai,5
+S0183,curd rice,3
+S0183,lemon rice,2
+S0183,buttermilk,3
+S0183,banana,4
+S0183,egg puff,3
+S0184,masala dosa,5
+S0184,idli,4
+S0184,filter coffee,4
+S0184,samosa,4
+S0184,curd rice,5
+S0184,lemon rice,4
+S0184,banana,4
+S0184,egg puff,2
+S0185,idli,3
+S0185,vada,4
+S0185,filter coffee,4
+S0185,samosa,4
+S0185,banana,2
+S0185,egg puff,1
+S0186,idli,4
+S0186,vada,3
+S0186,banana,2
+S0186,egg puff,1
+S0187,masala dosa,5
+S0187,vada,5
+S0187,filter coffee,4
+S0187,buttermilk,4
+S0187,egg puff,5
+S0188,masala dosa,5
+S0188,filter coffee,4
+S0188,chai,3
+S0188,samosa,2
+S0188,veg thali,2
+S0188,curd rice,3
+S0188,buttermilk,4
+S0189,masala dosa,5
+S0189,idli,3
+S0189,curd rice,4
+S0189,buttermilk,4
+S0190,masala dosa,4
+S0190,idli,5
+S0190,chai,3
+S0190,veg thali,3
+S0190,curd rice,5
+S0190,buttermilk,4
+S0190,banana,3
+S0190,egg puff,2
+S0191,idli,4
+S0191,filter coffee,4
+S0191,chai,3
+S0191,samosa,5
+S0191,curd rice,4
+S0191,buttermilk,3
+S0191,banana,4
+S0191,egg puff,3
+S0192,idli,3
+S0192,filter coffee,4
+S0192,chai,3
+S0192,veg thali,4
+S0192,curd rice,3
+S0192,lemon rice,3
+S0192,buttermilk,2
+S0192,banana,3
+S0192,egg puff,2
+S0193,masala dosa,3
+S0193,vada,4
+S0193,filter coffee,4
+S0193,chai,3
+S0193,lemon rice,3
+S0193,banana,4
+S0193,egg puff,3
+S0194,idli,4
+S0194,samosa,4
+S0194,curd rice,4
+S0194,banana,4
+S0194,egg puff,2
+S0195,masala dosa,4
+S0195,vada,1
+S0195,chai,5
+S0195,samosa,2
+S0195,curd rice,2
+S0195,egg puff,3
+S0196,masala dosa,5
+S0196,vada,5
+S0196,curd rice,5
+S0196,egg puff,3
+S0197,veg thali,3
+S0197,curd rice,3
+S0197,banana,3
+S0197,egg puff,2
+S0198,masala dosa,2
+S0198,idli,4
+S0198,vada,3
+S0198,chai,4
+S0198,samosa,3
+S0198,veg thali,4
+S0199,vada,5
+S0199,chai,3
+S0199,samosa,4
+S0199,buttermilk,3
+S0200,filter coffee,3
+S0200,chai,5
+S0200,veg thali,5
+S0200,lemon rice,4
+S0200,buttermilk,2
+S0200,egg puff,4

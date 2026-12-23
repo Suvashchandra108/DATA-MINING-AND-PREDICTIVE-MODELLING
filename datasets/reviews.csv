@@ -1,0 +1,501 @@
+review_id,text,sentiment
+1,Friendly staff and clean tables and really tasty idli today!,positive
+2,The idli was cold and stale...,negative
+3,Friendly staff and clean tables and egg puff is value for money...,positive
+4,The egg puff was fresh and hot and loved the buttermilk!,positive
+5,Quick service and good veg thali...,positive
+6,Waited too long for masala dosa and average banana nothing special!,negative
+7,The veg thali was cold and stale and waited too long for buttermilk and veg thali was fine but the queue was long.,negative
+8,Really tasty lemon rice today and idli is value for money and average samosa nothing special!,positive
+9,The lemon rice was fresh and hot and quick service and good buttermilk and average lemon rice nothing special!,positive
+10,Friendly staff and clean tables and really tasty idli today...,positive
+11,The samosa was fresh and hot and really tasty curd rice today and vada was fine but the queue was long...,positive
+12,Really tasty idli today!,positive
+13,The filter coffee was fresh and hot.,positive
+14,Friendly staff and clean tables and samosa was fine but the queue was long.,positive
+15,Really tasty masala dosa today and curd rice was fine but the queue was long!,positive
+16,Waited too long for buttermilk and waited too long for masala dosa!,negative
+17,Lemon rice is value for money and quick service and good buttermilk!,positive
+18,The masala dosa was not good and egg puff is overpriced now...,negative
+19,Rude staff and dirty tables!,negative
+20,Really tasty egg puff today and veg thali was fine but the queue was long...,positive
+21,Lemon rice is value for money and loved the filter coffee and chai was fine but the queue was long!,positive
+22,The idli was cold and stale!,negative
+23,Idli is value for money and average lemon rice nothing special.,positive
+24,Rude staff and dirty tables and the chai was not good...,negative
+25,Quick service and good veg thali...,positive
+26,Masala dosa is overpriced now and the egg puff was not good and average curd rice nothing special...,negative
+27,Really tasty samosa today.,positive
+28,Tasteless vada again and the samosa was not good and average curd rice nothing special.,negative
+29,Vada is value for money...,positive
+30,Quick service and good egg puff and masala dosa is value for money.,positive
+31,Loved the lemon rice and average chai nothing special!,positive
+32,Friendly staff and clean tables and the masala dosa was fresh and hot.,positive
+33,Masala dosa is value for money.,positive
+34,The curd rice was fresh and hot!,positive
+35,Loved the filter coffee!,positive
+36,Waited too long for idli and waited too long for idli.,negative
+37,Really tasty lemon rice today and the lemon rice was fresh and hot.,positive
+38,The curd rice was cold and stale and rude staff and dirty tables and egg puff was fine but the queue was long!,negative
+39,The filter coffee was cold and stale and tasteless lemon rice again...,negative
+40,Waited too long for lemon rice and the filter coffee was not good.,negative
+41,Friendly staff and clean tables...,positive
+42,The masala dosa was fresh and hot and really tasty egg puff today and average veg thali nothing special...,positive
+43,Friendly staff and clean tables and the lemon rice was fresh and hot.,positive
+44,Loved the filter coffee.,positive
+45,Veg thali is overpriced now...,negative
+46,Rude staff and dirty tables...,negative
+47,Samosa is value for money and quick service and good lemon rice...,positive
+48,Rude staff and dirty tables!,negative
+49,The chai was not good.,negative
+50,Chai is value for money and loved the banana...,positive
+51,Loved the vada and vada was fine but the queue was long...,positive
+52,Rude staff and dirty tables and the samosa was not good and masala dosa was fine but the queue was long!,negative
+53,The curd rice was not good and waited too long for masala dosa and egg puff was fine but the queue was long.,negative
+54,Friendly staff and clean tables and filter coffee was fine but the queue was long.,positive
+55,The vada was fresh and hot and average banana nothing special...,positive
+56,Really tasty masala dosa today and average masala dosa nothing special.,positive
+57,Waited too long for vada and the masala dosa was not good...,negative
+58,Curd rice is overpriced now...,negative
+59,Loved the chai and average buttermilk nothing special...,positive
+60,Egg puff is overpriced now...,negative
+61,Tasteless filter coffee again...,negative
+62,Tasteless curd rice again and rude staff and dirty tables...,negative
+63,Tasteless filter coffee again...,negative
+64,The chai was cold and stale!,negative
+65,Quick service and good vada and really tasty idli today!,positive
+66,The vada was fresh and hot and loved the banana...,positive
+67,The idli was fresh and hot and quick service and good masala dosa.,positive
+68,Really tasty samosa today and friendly staff and clean tables...,positive
+69,Masala dosa is value for money!,positive
+70,The veg thali was cold and stale and waited too long for lemon rice!,negative
+71,Rude staff and dirty tables and the samosa was not good!,negative
+72,The vada was cold and stale and the egg puff was not good...,negative
+73,Loved the banana and banana is value for money.,positive
+74,Really tasty buttermilk today and curd rice was fine but the queue was long...,positive
+75,The idli was fresh and hot.,positive
+76,The lemon rice was fresh and hot and quick service and good vada and buttermilk was fine but the queue was long...,positive
+77,Quick service and good veg thali and masala dosa was fine but the queue was long!,positive
+78,Loved the idli and really tasty idli today and average lemon rice nothing special...,positive
+79,The veg thali was not good and buttermilk was fine but the queue was long.,negative
+80,Tasteless egg puff again and rude staff and dirty tables.,negative
+81,Samosa is overpriced now and veg thali is overpriced now!,negative
+82,Friendly staff and clean tables and loved the masala dosa!,positive
+83,Lemon rice is value for money...,positive
+84,Quick service and good banana and idli was fine but the queue was long.,positive
+85,Waited too long for banana.,negative
+86,Quick service and good banana.,positive
+87,Waited too long for samosa and vada was fine but the queue was long...,negative
+88,Filter coffee is value for money...,positive
+89,Rude staff and dirty tables and the banana was cold and stale and average veg thali nothing special!,negative
+90,Tasteless banana again...,negative
+91,Lemon rice is overpriced now and the samosa was not good!,negative
+92,The masala dosa was cold and stale!,negative
+93,The buttermilk was fresh and hot and friendly staff and clean tables...,positive
+94,The filter coffee was fresh and hot and the curd rice was fresh and hot!,positive
+95,Idli is value for money and egg puff is value for money.,positive
+96,Loved the veg thali and the veg thali was fresh and hot!,positive
+97,Loved the filter coffee and quick service and good banana!,positive
+98,Loved the chai and banana was fine but the queue was long!,positive
+99,Egg puff is overpriced now and average egg puff nothing special.,negative
+100,Curd rice is overpriced now...,negative
+101,Veg thali is value for money and quick service and good chai.,positive
+102,Friendly staff and clean tables and the samosa was fresh and hot.,positive
+103,The banana was not good and lemon rice is overpriced now and samosa was fine but the queue was long!,negative
+104,The lemon rice was cold and stale and average chai nothing special...,negative
+105,Vada is value for money and filter coffee was fine but the queue was long...,positive
+106,Rude staff and dirty tables and the veg thali was cold and stale...,negative
+107,Tasteless chai again...,negative
+108,The chai was fresh and hot and buttermilk was fine but the queue was long.,positive
+109,Tasteless filter coffee again and the vada was not good!,negative
+110,Friendly staff and clean tables and loved the buttermilk...,positive
+111,Friendly staff and clean tables and lemon rice was fine but the queue was long...,positive
+112,Loved the filter coffee and veg thali is value for money and idli was fine but the queue was long!,positive
+113,Vada is value for money...,positive
+114,Really tasty masala dosa today!,positive
+115,The chai was not good and buttermilk is overpriced now!,negative
+116,Loved the masala dosa.,positive
+117,Vada is overpriced now and idli is overpriced now!,negative
+118,Vada is overpriced now...,negative
+119,Really tasty chai today and friendly staff and clean tables and average buttermilk nothing special.,positive
+120,Really tasty veg thali today.,positive
+121,Tasteless masala dosa again.,negative
+122,Filter coffee is value for money and really tasty egg puff today and average chai nothing special!,positive
+123,Waited too long for masala dosa...,negative
+124,Veg thali is value for money.,positive
+125,Friendly staff and clean tables and quick service and good buttermilk and average lemon rice nothing special.,positive
+126,The egg puff was not good!,negative
+127,Really tasty masala dosa today.,positive
+128,The curd rice was cold and stale and samosa is overpriced now.,negative
+129,Vada is overpriced now and waited too long for curd rice...,negative
+130,Tasteless veg thali again!,negative
+131,Filter coffee is overpriced now.,negative
+132,Rude staff and dirty tables...,negative
+133,Really tasty buttermilk today.,positive
+134,Chai is value for money and the chai was fresh and hot!,positive
+135,Veg thali is overpriced now and tasteless buttermilk again.,negative
+136,Waited too long for banana.,negative
+137,Loved the egg puff and the samosa was fresh and hot...,positive
+138,Quick service and good chai and masala dosa is value for money.,positive
+139,Loved the chai and really tasty veg thali today.,positive
+140,Rude staff and dirty tables...,negative
+141,Friendly staff and clean tables and average idli nothing special...,positive
+142,The filter coffee was fresh and hot and loved the filter coffee.,positive
+143,The banana was not good and tasteless filter coffee again...,negative
+144,Buttermilk is value for money...,positive
+145,Waited too long for masala dosa.,negative
+146,Tasteless filter coffee again and samosa was fine but the queue was long!,negative
+147,Lemon rice is value for money and veg thali is value for money!,positive
+148,Loved the buttermilk and quick service and good masala dosa...,positive
+149,Rude staff and dirty tables.,negative
+150,Veg thali is value for money and the chai was fresh and hot...,positive
+151,Friendly staff and clean tables and the buttermilk was fresh and hot...,positive
+152,The lemon rice was cold and stale...,negative
+153,Really tasty filter coffee today and loved the idli!,positive
+154,Curd rice is value for money and loved the filter coffee...,positive
+155,The masala dosa was cold and stale and waited too long for samosa and lemon rice was fine but the queue was long...,negative
+156,The egg puff was not good!,negative
+157,Loved the egg puff and really tasty samosa today and average samosa nothing special.,positive
+158,The banana was fresh and hot!,positive
+159,The veg thali was cold and stale and waited too long for egg puff.,negative
+160,Egg puff is value for money.,positive
+161,Loved the buttermilk.,positive
+162,Rude staff and dirty tables and the lemon rice was cold and stale and average samosa nothing special.,negative
+163,Loved the idli and average buttermilk nothing special...,positive
+164,The vada was cold and stale and filter coffee was fine but the queue was long!,negative
+165,Loved the buttermilk...,positive
+166,Really tasty egg puff today...,positive
+167,Tasteless idli again and the banana was cold and stale and vada was fine but the queue was long!,negative
+168,Quick service and good idli and average idli nothing special!,positive
+169,The curd rice was cold and stale and the idli was cold and stale.,negative
+170,Loved the banana and vada was fine but the queue was long...,positive
+171,The egg puff was not good and the banana was not good!,negative
+172,The curd rice was cold and stale and egg puff is overpriced now and average veg thali nothing special.,negative
+173,The veg thali was not good and the idli was cold and stale.,negative
+174,The idli was fresh and hot and friendly staff and clean tables...,positive
+175,Quick service and good idli and loved the chai and average vada nothing special!,positive
+176,The samosa was not good!,negative
+177,Friendly staff and clean tables!,positive
+178,Loved the buttermilk and average banana nothing special!,positive
+179,Really tasty filter coffee today!,positive
+180,Idli is value for money...,positive
+181,Really tasty samosa today and friendly staff and clean tables and average masala dosa nothing special...,positive
+182,Quick service and good curd rice and really tasty egg puff today!,positive
+183,Quick service and good buttermilk and average vada nothing special.,positive
+184,Tasteless curd rice again and the chai was cold and stale.,negative
+185,The chai was not good and tasteless masala dosa again!,negative
+186,Waited too long for curd rice and the masala dosa was not good and average filter coffee nothing special...,negative
+187,Really tasty filter coffee today...,positive
+188,Rude staff and dirty tables and the filter coffee was not good...,negative
+189,Friendly staff and clean tables...,positive
+190,Filter coffee is value for money.,positive
+191,Egg puff is overpriced now!,negative
+192,Vada is value for money and the banana was fresh and hot!,positive
+193,Loved the veg thali and quick service and good lemon rice.,positive
+194,Waited too long for vada and the egg puff was cold and stale...,negative
+195,Tasteless banana again and banana is overpriced now.,negative
+196,Waited too long for samosa and rude staff and dirty tables.,negative
+197,The chai was not good and rude staff and dirty tables...,negative
+198,Waited too long for vada...,negative
+199,Curd rice is overpriced now...,negative
+200,The banana was fresh and hot and veg thali is value for money.,positive
+201,Loved the masala dosa.,positive
+202,The vada was not good!,negative
+203,The samosa was fresh and hot and quick service and good samosa...,positive
+204,Tasteless masala dosa again...,negative
+205,The masala dosa was cold and stale and the samosa was not good.,negative
+206,Tasteless idli again...,negative
+207,Loved the idli and loved the chai and average samosa nothing special!,positive
+208,The buttermilk was not good and tasteless masala dosa again...,negative
+209,Loved the vada and average buttermilk nothing special!,positive
+210,Really tasty filter coffee today...,positive
+211,The vada was fresh and hot and curd rice was fine but the queue was long.,positive
+212,Quick service and good vada and buttermilk was fine but the queue was long!,positive
+213,The chai was not good...,negative
+214,Masala dosa is value for money.,positive
+215,Quick service and good veg thali and masala dosa is value for money and average idli nothing special.,positive
+216,Loved the lemon rice and loved the veg thali and average samosa nothing special...,positive
+217,Waited too long for filter coffee!,negative
+218,Buttermilk is value for money!,positive
+219,Lemon rice is value for money and friendly staff and clean tables...,positive
+220,Really tasty veg thali today and banana was fine but the queue was long...,positive
+221,Quick service and good buttermilk!,positive
+222,Loved the samosa and really tasty banana today!,positive
+223,Lemon rice is overpriced now and vada is overpriced now and average curd rice nothing special!,negative
+224,The egg puff was fresh and hot and the idli was fresh and hot and average chai nothing special!,positive
+225,Quick service and good veg thali.,positive
+226,Tasteless chai again and the veg thali was cold and stale...,negative
+227,The masala dosa was cold and stale and samosa is overpriced now!,negative
+228,The buttermilk was cold and stale and egg puff was fine but the queue was long.,negative
+229,Quick service and good masala dosa...,positive
+230,The chai was not good and veg thali was fine but the queue was long.,negative
+231,The chai was cold and stale.,negative
+232,Friendly staff and clean tables and samosa was fine but the queue was long.,positive
+233,Rude staff and dirty tables...,negative
+234,Really tasty banana today and loved the chai.,positive
+235,The veg thali was fresh and hot.,positive
+236,The banana was not good!,negative
+237,The chai was cold and stale!,negative
+238,Quick service and good filter coffee and average buttermilk nothing special!,positive
+239,Samosa is overpriced now!,negative
+240,The buttermilk was cold and stale and average vada nothing special...,negative
+241,Tasteless idli again...,negative
+242,Loved the egg puff and veg thali was fine but the queue was long!,positive
+243,Buttermilk is value for money and quick service and good lemon rice and average veg thali nothing special.,positive
+244,The masala dosa was cold and stale and the egg puff was cold and stale!,negative
+245,Really tasty chai today and average banana nothing special!,positive
+246,Waited too long for masala dosa and rude staff and dirty tables and average veg thali nothing special!,negative
+247,Loved the veg thali...,positive
+248,Tasteless vada again and rude staff and dirty tables and average masala dosa nothing special!,negative
+249,The filter coffee was cold and stale and rude staff and dirty tables...,negative
+250,Quick service and good lemon rice and idli is value for money...,positive
+251,Rude staff and dirty tables and tasteless idli again and curd rice was fine but the queue was long!,negative
+252,Quick service and good banana and quick service and good idli!,positive
+253,Really tasty lemon rice today...,positive
+254,Tasteless chai again and waited too long for samosa and average filter coffee nothing special!,negative
+255,Rude staff and dirty tables.,negative
+256,Banana is overpriced now and tasteless veg thali again and samosa was fine but the queue was long!,negative
+257,The banana was fresh and hot.,positive
+258,Really tasty masala dosa today!,positive
+259,Friendly staff and clean tables!,positive
+260,Idli is value for money and really tasty curd rice today.,positive
+261,Friendly staff and clean tables and friendly staff and clean tables.,positive
+262,Waited too long for banana and chai was fine but the queue was long!,negative
+263,Vada is overpriced now.,negative
+264,Tasteless veg thali again...,negative
+265,The filter coffee was fresh and hot and vada was fine but the queue was long...,positive
+266,The chai was cold and stale.,negative
+267,The vada was fresh and hot and really tasty vada today and average vada nothing special.,positive
+268,Waited too long for samosa and the filter coffee was cold and stale and average egg puff nothing special!,negative
+269,Really tasty chai today...,positive
+270,Rude staff and dirty tables and average masala dosa nothing special.,negative
+271,Rude staff and dirty tables and rude staff and dirty tables!,negative
+272,Waited too long for egg puff and idli was fine but the queue was long!,negative
+273,Loved the banana and really tasty idli today!,positive
+274,Vada is overpriced now...,negative
+275,The idli was fresh and hot.,positive
+276,Tasteless vada again!,negative
+277,Quick service and good egg puff and friendly staff and clean tables and average vada nothing special!,positive
+278,Waited too long for veg thali and vada was fine but the queue was long...,negative
+279,Friendly staff and clean tables and curd rice is value for money...,positive
+280,Rude staff and dirty tables.,negative
+281,Really tasty chai today.,positive
+282,Rude staff and dirty tables and waited too long for chai.,negative
+283,Quick service and good chai!,positive
+284,Friendly staff and clean tables and buttermilk is value for money...,positive
+285,Waited too long for buttermilk...,negative
+286,Egg puff is value for money and masala dosa is value for money...,positive
+287,Masala dosa is overpriced now and the samosa was not good and chai was fine but the queue was long.,negative
+288,Chai is value for money and filter coffee was fine but the queue was long.,positive
+289,Waited too long for samosa and the filter coffee was cold and stale!,negative
+290,Tasteless buttermilk again and the lemon rice was cold and stale...,negative
+291,Quick service and good veg thali!,positive
+292,The filter coffee was cold and stale.,negative
+293,Friendly staff and clean tables and really tasty masala dosa today and average veg thali nothing special!,positive
+294,The chai was not good and rude staff and dirty tables and veg thali was fine but the queue was long...,negative
+295,Friendly staff and clean tables and lemon rice was fine but the queue was long!,positive
+296,Vada is value for money and loved the curd rice!,positive
+297,The buttermilk was not good and the banana was not good...,negative
+298,The lemon rice was fresh and hot and really tasty curd rice today.,positive
+299,Friendly staff and clean tables and quick service and good idli...,positive
+300,Waited too long for banana and waited too long for idli and average chai nothing special.,negative
+301,Curd rice is value for money and really tasty veg thali today.,positive
+302,Friendly staff and clean tables!,positive
+303,The egg puff was fresh and hot and friendly staff and clean tables and veg thali was fine but the queue was long.,positive
+304,The filter coffee was not good and waited too long for veg thali...,negative
+305,Really tasty filter coffee today and really tasty samosa today.,positive
+306,The lemon rice was not good and vada is overpriced now.,negative
+307,Friendly staff and clean tables and samosa is value for money and lemon rice was fine but the queue was long!,positive
+308,Really tasty banana today...,positive
+309,Loved the vada and really tasty buttermilk today...,positive
+310,The veg thali was cold and stale...,negative
+311,Friendly staff and clean tables and friendly staff and clean tables and average buttermilk nothing special.,positive
+312,Quick service and good curd rice and quick service and good banana...,positive
+313,Quick service and good chai...,positive
+314,Loved the veg thali and quick service and good vada...,positive
+315,Rude staff and dirty tables.,negative
+316,Really tasty filter coffee today.,positive
+317,The buttermilk was fresh and hot...,positive
+318,Rude staff and dirty tables...,negative
+319,The idli was not good.,negative
+320,Masala dosa is value for money and loved the idli.,positive
+321,Really tasty filter coffee today.,positive
+322,Friendly staff and clean tables!,positive
+323,Loved the idli and lemon rice was fine but the queue was long...,positive
+324,Quick service and good curd rice...,positive
+325,Quick service and good filter coffee and banana is value for money and average veg thali nothing special...,positive
+326,Loved the curd rice and quick service and good idli.,positive
+327,Loved the banana.,positive
+328,The samosa was cold and stale and waited too long for chai and vada was fine but the queue was long...,negative
+329,The veg thali was cold and stale.,negative
+330,Loved the idli and average egg puff nothing special.,positive
+331,Samosa is overpriced now...,negative
+332,Waited too long for buttermilk and rude staff and dirty tables.,negative
+333,Quick service and good vada and loved the curd rice!,positive
+334,Quick service and good lemon rice.,positive
+335,Tasteless masala dosa again and egg puff is overpriced now and samosa was fine but the queue was long.,negative
+336,Waited too long for chai and filter coffee is overpriced now.,negative
+337,Loved the chai and vada was fine but the queue was long.,positive
+338,Really tasty buttermilk today...,positive
+339,The chai was cold and stale.,negative
+340,Curd rice is value for money and loved the egg puff and average lemon rice nothing special...,positive
+341,Friendly staff and clean tables and friendly staff and clean tables...,positive
+342,The samosa was cold and stale...,negative
+343,The chai was fresh and hot and curd rice is value for money!,positive
+344,The egg puff was not good!,negative
+345,Loved the masala dosa and the idli was fresh and hot...,positive
+346,Tasteless egg puff again...,negative
+347,Really tasty veg thali today and the vada was fresh and hot!,positive
+348,Tasteless curd rice again and masala dosa was fine but the queue was long...,negative
+349,The buttermilk was fresh and hot and quick service and good filter coffee and average buttermilk nothing special.,positive
+350,Loved the buttermilk and quick service and good buttermilk.,positive
+351,Masala dosa is overpriced now and egg puff is overpriced now and average samosa nothing special!,negative
+352,Samosa is value for money!,positive
+353,Masala dosa is value for money.,positive
+354,The vada was fresh and hot.,positive
+355,Rude staff and dirty tables and curd rice was fine but the queue was long...,negative
+356,The chai was fresh and hot.,positive
+357,The banana was cold and stale and buttermilk is overpriced now and chai was fine but the queue was long.,negative
+358,The egg puff was fresh and hot!,positive
+359,Really tasty curd rice today and the banana was fresh and hot and egg puff was fine but the queue was long!,positive
+360,The curd rice was fresh and hot...,positive
+361,Really tasty veg thali today.,positive
+362,Curd rice is value for money...,positive
+363,Really tasty buttermilk today and the samosa was fresh and hot!,positive
+364,Rude staff and dirty tables...,negative
+365,Really tasty veg thali today and really tasty chai today.,positive
+366,Idli is value for money!,positive
+367,Lemon rice is overpriced now!,negative
+368,Tasteless veg thali again.,negative
+369,Friendly staff and clean tables.,positive
+370,Tasteless buttermilk again and filter coffee is overpriced now and buttermilk was fine but the queue was long!,negative
+371,Tasteless veg thali again.,negative
+372,Veg thali is overpriced now and tasteless vada again...,negative
+373,Loved the egg puff!,positive
+374,Tasteless buttermilk again and the banana was cold and stale.,negative
+375,Friendly staff and clean tables.,positive
+376,The masala dosa was not good!,negative
+377,The filter coffee was cold and stale!,negative
+378,Really tasty vada today and really tasty idli today.,positive
+379,Waited too long for vada and rude staff and dirty tables.,negative
+380,Really tasty chai today.,positive
+381,Curd rice is value for money.,positive
+382,The vada was not good and rude staff and dirty tables.,negative
+383,The lemon rice was fresh and hot and quick service and good idli!,positive
+384,The filter coffee was cold and stale and the buttermilk was cold and stale and average idli nothing special...,negative
+385,Tasteless vada again and waited too long for lemon rice...,negative
+386,Tasteless banana again and tasteless vada again!,negative
+387,Lemon rice is value for money and really tasty curd rice today.,positive
+388,Buttermilk is value for money and really tasty chai today...,positive
+389,Really tasty vada today and average buttermilk nothing special.,positive
+390,Friendly staff and clean tables and loved the samosa...,positive
+391,The masala dosa was not good!,negative
+392,The buttermilk was fresh and hot and friendly staff and clean tables...,positive
+393,The filter coffee was cold and stale and idli is overpriced now and veg thali was fine but the queue was long.,negative
+394,Friendly staff and clean tables and average filter coffee nothing special.,positive
+395,Vada is overpriced now...,negative
+396,Loved the egg puff.,positive
+397,Veg thali is value for money and average filter coffee nothing special.,positive
+398,The veg thali was fresh and hot and friendly staff and clean tables...,positive
+399,The lemon rice was not good and average egg puff nothing special.,negative
+400,Tasteless samosa again and tasteless idli again!,negative
+401,Friendly staff and clean tables and the samosa was fresh and hot!,positive
+402,The veg thali was cold and stale and banana is overpriced now!,negative
+403,The veg thali was fresh and hot and masala dosa was fine but the queue was long...,positive
+404,Tasteless filter coffee again!,negative
+405,Loved the egg puff.,positive
+406,Samosa is value for money.,positive
+407,Chai is overpriced now...,negative
+408,Filter coffee is value for money and the lemon rice was fresh and hot.,positive
+409,Friendly staff and clean tables and average lemon rice nothing special.,positive
+410,Tasteless banana again.,negative
+411,Really tasty egg puff today and average banana nothing special!,positive
+412,The masala dosa was fresh and hot!,positive
+413,Really tasty egg puff today...,positive
+414,The vada was fresh and hot and quick service and good vada and buttermilk was fine but the queue was long!,positive
+415,Quick service and good chai and quick service and good chai!,positive
+416,Quick service and good chai and loved the idli.,positive
+417,Quick service and good lemon rice!,positive
+418,Loved the filter coffee and loved the idli!,positive
+419,Really tasty filter coffee today and really tasty buttermilk today.,positive
+420,The lemon rice was fresh and hot and friendly staff and clean tables.,positive
+421,Egg puff is value for money and loved the banana...,positive
+422,The masala dosa was cold and stale and average egg puff nothing special!,negative
+423,Quick service and good lemon rice and loved the veg thali...,positive
+424,Rude staff and dirty tables and average buttermilk nothing special.,negative
+425,The curd rice was fresh and hot and loved the vada...,positive
+426,Quick service and good filter coffee.,positive
+427,Rude staff and dirty tables...,negative
+428,Quick service and good chai!,positive
+429,Loved the veg thali and really tasty masala dosa today...,positive
+430,Rude staff and dirty tables...,negative
+431,Tasteless masala dosa again and tasteless veg thali again...,negative
+432,Really tasty vada today.,positive
+433,Rude staff and dirty tables and waited too long for lemon rice.,negative
+434,Banana is value for money!,positive
+435,Rude staff and dirty tables and rude staff and dirty tables!,negative
+436,Rude staff and dirty tables and the veg thali was cold and stale.,negative
+437,Loved the banana and the buttermilk was fresh and hot and curd rice was fine but the queue was long!,positive
+438,The banana was fresh and hot and really tasty banana today...,positive
+439,Tasteless egg puff again...,negative
+440,Banana is value for money and idli was fine but the queue was long!,positive
+441,The masala dosa was not good and tasteless lemon rice again...,negative
+442,Curd rice is value for money...,positive
+443,Loved the filter coffee and filter coffee is value for money and average chai nothing special.,positive
+444,Quick service and good buttermilk and quick service and good veg thali...,positive
+445,Quick service and good samosa and veg thali was fine but the queue was long.,positive
+446,Chai is value for money.,positive
+447,Friendly staff and clean tables.,positive
+448,The curd rice was fresh and hot and filter coffee is value for money!,positive
+449,The curd rice was cold and stale and lemon rice is overpriced now and average vada nothing special!,negative
+450,Quick service and good idli.,positive
+451,Really tasty filter coffee today and loved the vada and average banana nothing special...,positive
+452,Vada is value for money and friendly staff and clean tables!,positive
+453,Rude staff and dirty tables and rude staff and dirty tables!,negative
+454,Friendly staff and clean tables.,positive
+455,Banana is value for money and filter coffee was fine but the queue was long!,positive
+456,The buttermilk was fresh and hot and quick service and good lemon rice!,positive
+457,Friendly staff and clean tables!,positive
+458,The curd rice was not good and rude staff and dirty tables.,negative
+459,The banana was cold and stale and average lemon rice nothing special!,negative
+460,Quick service and good banana.,positive
+461,Banana is value for money!,positive
+462,Veg thali is value for money...,positive
+463,Lemon rice is value for money!,positive
+464,The idli was not good and veg thali was fine but the queue was long!,negative
+465,Quick service and good vada and really tasty idli today...,positive
+466,Really tasty egg puff today.,positive
+467,Really tasty veg thali today and the filter coffee was fresh and hot!,positive
+468,The chai was cold and stale!,negative
+469,The curd rice was not good and banana was fine but the queue was long.,negative
+470,The egg puff was cold and stale and waited too long for idli...,negative
+471,Really tasty egg puff today!,positive
+472,Tasteless lemon rice again and rude staff and dirty tables!,negative
+473,The vada was not good and rude staff and dirty tables...,negative
+474,Veg thali is value for money.,positive
+475,Really tasty lemon rice today and average veg thali nothing special...,positive
+476,The idli was cold and stale and the curd rice was not good!,negative
+477,Really tasty veg thali today and average filter coffee nothing special!,positive
+478,Really tasty vada today.,positive
+479,The masala dosa was fresh and hot and the veg thali was fresh and hot!,positive
+480,The chai was fresh and hot and really tasty curd rice today...,positive
+481,Friendly staff and clean tables!,positive
+482,The veg thali was not good and the filter coffee was not good and average vada nothing special.,negative
+483,Quick service and good buttermilk and quick service and good curd rice!,positive
+484,Vada is overpriced now...,negative
+485,Friendly staff and clean tables.,positive
+486,Really tasty banana today and the lemon rice was fresh and hot and average lemon rice nothing special...,positive
+487,The samosa was fresh and hot and idli is value for money and egg puff was fine but the queue was long.,positive
+488,Curd rice is overpriced now!,negative
+489,The egg puff was cold and stale...,negative
+490,Friendly staff and clean tables and the banana was fresh and hot and average vada nothing special!,positive
+491,Really tasty vada today and really tasty banana today...,positive
+492,Really tasty masala dosa today and loved the buttermilk and average lemon rice nothing special!,positive
+493,Friendly staff and clean tables and friendly staff and clean tables!,positive
+494,Filter coffee is value for money!,positive
+495,Quick service and good filter coffee and friendly staff and clean tables.,positive
+496,Banana is overpriced now!,negative
+497,Quick service and good egg puff and quick service and good filter coffee...,positive
+498,Rude staff and dirty tables.,negative
+499,Quick service and good egg puff...,positive
+500,Really tasty samosa today and quick service and good egg puff...,positive

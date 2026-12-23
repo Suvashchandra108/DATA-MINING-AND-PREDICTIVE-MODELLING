@@ -1,0 +1,185 @@
+# Module 3: What drives spending?
+
+The data is clean. Now we look at it properly, find natural groups of students, and build our first predictive models.
+
+**Outcomes:** CO3, CO4. **Labs:** [5 and 6](/labs/README.md). **You need:** [Statistics](/foundations/statistics.md), [Calculus](/foundations/calculus.md).
+
+## Exploratory data analysis
+
+EDA means looking before modelling. It finds errors, suggests features and checks assumptions. Anscombe's famous quartet has four datasets with nearly identical means, variances, correlations and regression lines. Plotted, one is a line, one a curve, one a line with an outlier, and one a vertical stack. Summaries alone would never tell you.
+
+| Question | Plot | Look for |
+|---|---|---|
+| How is one numeric variable spread? | histogram | skew, several peaks, gaps |
+| How do groups compare? | box plots side by side | shifted medians, different spread |
+| How do two numeric variables relate? | scatter plot | shape, clusters, outliers |
+| How do many variables relate? | correlation heatmap | blocks of related features |
+
+A **box plot** shows the median, the middle half of the data, whiskers to the last point within 1.5 IQR of the box, and outliers beyond. It hides multiple peaks, so pair it with a histogram. And try several bin widths, because one histogram can mislead.
+
+## Covariance and correlation
+
+Covariance gives direction and depends on units. Correlation $r$ standardises it to between −1 and 1.
+
+- **Pearson** measures linear association.
+- **Spearman** is Pearson on ranks. It captures any steadily rising or falling relation and resists outliers.
+
+At our canteen, waiting time and satisfaction have $r=-0.52$. Does waiting *cause* dissatisfaction? It is plausible, but correlation alone cannot say: perhaps peak hours bring both queues and rushed cooking. An experiment, such as opening a second counter on random days, could tell.
+
+## Clustering
+
+Grouping similar objects without labels.
+
+### K-means
+
+1. Choose $k$ starting centres.
+2. **Assign** each point to its nearest centre.
+3. **Move** each centre to the mean of its points.
+4. Repeat 2 and 3 until nothing changes.
+
+It minimises $\text{SSE}=\sum_k\sum_{x\in C_k}\lVert x-\mu_k\rVert^2$. Neither step can raise the SSE, so it always stops, though perhaps at a poor local minimum. Hence many restarts, and the k-means++ start that spreads the centres out.
+
+**Worked example.** Points 2, 3, 10, 12 with centres 2 and 3. Assign: {2}, {3, 10, 12}. Move: 2 and 8.33. Assign: 3 is now nearer to 2, giving {2, 3}, {10, 12}. Move: 2.5 and 11. Nothing changes after that.
+
+<div class="demo" data-demo="kmeans"></div>
+
+Try placing two centres inside the same cloud and watch it struggle.
+
+**Choosing k.** Plot SSE against $k$ and look for an elbow. Or use the **silhouette**, $s=\frac{b-a}{\max(a,b)}$, where $a$ is the mean distance to a point's own cluster and $b$ to the nearest other one. It is near 1 when well placed and near 0 on a border.
+
+K-means prefers round clusters of similar size, and it needs scaled features.
+
+### Hierarchical clustering
+
+The agglomerative version starts with every point alone and keeps merging the two closest clusters. The **dendrogram** records each merge and its height; cut it at any height to get clusters. There is no need to fix $k$ first.
+
+| Linkage | Distance between clusters | Tendency |
+|---|---|---|
+| Single | closest pair | long chains |
+| Complete | farthest pair | compact, sensitive to outliers |
+| Average | mean of all pairs | a compromise |
+| Ward | increase in SSE | round, similar sizes |
+
+**Worked example.** Points 1, 2, 6, 9 with single linkage: merge 1 and 2 at height 1, then 6 and 9 at height 3, then both groups at height 4.
+
+It needs every pairwise distance, so memory grows as $n^2$. Fine for 600 students, impossible for 6 million.
+
+## Outlier detection
+
+| Method | Idea | Good for |
+|---|---|---|
+| z-score, IQR | far from the centre of one variable | quick checks |
+| Mahalanobis distance | far, allowing for correlation | several related variables |
+| k-NN distance, LOF | in a sparser area than its neighbours | uneven density |
+| DBSCAN | belongs to no dense region | clusters of any shape |
+| Isolation forest | easy to separate with random cuts | many features |
+
+A student with 2 visits a week and ₹4,000 of spending is ordinary on each axis and odd on both together. Only multivariate methods see that.
+
+## Regression
+
+$$y=\beta_0+\beta_1x_1+\dots+\beta_px_p+\varepsilon\qquad \hat\beta=(X^\top X)^{-1}X^\top y$$
+
+After removing the five typing errors found in Module 1, visits alone explain spending well:
+
+$$\widehat{\text{spend}}=361+264\times\text{visits per week},\qquad R^2=0.92$$
+
+One more weekly visit goes with about ₹264 more a month. That fits common sense: 4.3 extra visits at roughly ₹60 each. Always check a coefficient against the world.
+
+Now add distance and waiting time. On the rows where all three are present $R^2$ barely moves (0.93), and neither new variable is significant ($p=0.41$ and $0.96$). They add complexity, not knowledge. **Adjusted $R^2$** charges for each extra variable, which plain $R^2$ does not:
+
+$$R^2_{adj}=1-(1-R^2)\frac{n-1}{n-p-1}$$
+
+In multiple regression, $\beta_j$ is the change in $y$ for one unit of $x_j$ *with the other variables held fixed*.
+
+### Assumptions and diagnostics
+
+| Assumption | How to check | If it fails |
+|---|---|---|
+| Linearity | residuals against fitted: no curve | transform, or add terms |
+| Independence | Durbin–Watson near 2 | time-series model |
+| Constant variance | residuals: no funnel shape | log of $y$, robust errors |
+| Normal errors | Q–Q plot is straight | matters mostly in small samples |
+| No strong multicollinearity | VIF below about 5 to 10 | drop or combine features |
+
+$\text{VIF}_j=1/(1-R_j^2)$, where $R_j^2$ comes from regressing $x_j$ on the other features. **Cook's distance** finds single points that pull the whole line.
+
+Note that normality is about the *errors*, not about $x$ or $y$.
+
+## ANOVA
+
+Does mean satisfaction differ between students with short, medium and long waits? Running three $t$-tests would inflate the false-alarm rate. **Analysis of variance** asks one question: is the variation *between* groups large compared with the variation *within* them?
+
+$$F=\frac{SS_B/(k-1)}{SS_W/(n-k)}$$
+
+**Worked example.** Groups (4, 5, 6), (6, 7, 8), (9, 10, 11) have means 5, 7, 10 and grand mean 7.33.
+
+- $SS_B=3[(5-7.33)^2+(7-7.33)^2+(10-7.33)^2]=38$
+- $SS_W=2+2+2=6$
+- $F=(38/2)/(6/6)=19$, with $p\approx0.0025$. The means differ.
+
+On the canteen data, group means are 3.65, 3.18 and 2.57 with $F\approx75$: a clear effect. Satisfaction by *year of study* gives $F\approx1.1$, $p\approx0.36$: no evidence of a difference.
+
+ANOVA says that *some* means differ, not which. Follow up with Tukey's HSD.
+
+## Parametric and non-parametric models
+
+| | Parametric | Non-parametric |
+|---|---|---|
+| Form | fixed in advance, fixed number of parameters | grows with the data |
+| Examples | linear and logistic regression, LDA | k-NN, decision trees |
+| Strength | needs little data, easy to read | flexible |
+| Risk | wrong form gives bias | needs more data, may overfit |
+
+Tests have the same split. **Kruskal–Wallis** is the rank-based relative of ANOVA. Because satisfaction is ordinal it is arguably the better choice here, and it agrees ($H\approx118$).
+
+## Classification basics
+
+When the target is a category, we classify.
+
+- **Logistic regression** models $P(y=1)=\frac{1}{1+e^{-(\beta_0+\beta^\top x)}}$. One more unit of $x_j$ multiplies the odds by $e^{\beta_j}$.
+- **k-nearest neighbours** takes a vote of the $k$ closest training points. Small $k$ overfits and large $k$ underfits.
+- **Decision trees** ask the question that best reduces impurity, such as Gini $=1-\sum p_i^2$.
+- **Naive Bayes** applies Bayes' theorem as if features were independent.
+
+Always start with a baseline. About 60% of our students do not renew, so "nobody renews" is already about 60% accurate.
+
+## Frequent patterns as exploration
+
+The rules of Module 2 are also an EDA tool. Turn numeric columns into bands and mine {hostel = yes, visits = high} ⇒ {renewed = yes}. This finds *combinations* that single-variable plots miss. Treat the results as ideas to test on new data, not as conclusions.
+
+## Check yourself
+
+```quiz
+Q: Which change can never raise the K-means SSE?
+* Reassigning points to their nearest centre
+- Reducing k by one
+- Moving a centre to a random point
+E: Each point picks the smallest available distance, so the total cannot rise.
+
+Q: You add a column of random numbers to a regression. On the training data R² will…
+- fall
+* stay the same or rise
+- become negative
+E: Least squares can always ignore the column, so the fit never gets worse. Adjusted R² can fall.
+
+Q: Residuals fan out as fitted values grow. Which assumption fails?
+- Linearity
+- Independence
+* Constant variance
+E: This is heteroscedasticity. Try modelling the log of the target.
+
+Q: ANOVA gives p = 0.001 for three groups. You may conclude that…
+- all three means differ
+* at least one mean differs from another
+- the first group is best
+E: ANOVA is a global test. A post-hoc test finds the pairs.
+```
+
+## Questions for class
+
+1. Two teams cluster the same students and find 3 and 5 groups. Is one of them wrong?
+2. Our regression has $R^2=0.92$. Name a decision it is good enough for, and one it is not.
+3. An AI-written report says "each visit *causes* ₹264 of extra spending". Rewrite the sentence correctly.
+
+**Next:** [Assignment 3](/assignments/assignment-3-standard.md), or [Module 4](/modules/module-4.md).
