@@ -22,6 +22,8 @@ The arrows go backwards too. A strange pattern usually sends you back to cleanin
 
 **How the field grew.** File processing (1960s) gave way to relational databases and SQL (1970s–80s), then data warehouses and OLAP, and the term *KDD* around 1989. The 1990s brought Apriori and other scalable algorithms, the 2000s web and stream mining, and the 2010s big-data platforms and deep learning. Today AI assistants write much of the code, which makes *checking* results the scarcer skill. That is why CO5 exists.
 
+<div class="demo" data-demo="pipeline"></div>
+
 ## Types of data
 
 | Type | Meaningful operations | Example | Typical value |
@@ -142,6 +144,8 @@ Turning a continuous value into intervals.
 
 The share of variance kept is $\sum_{i\le k}\lambda_i/\sum_i\lambda_i$. If the eigenvalues are 3 and 1, the first component keeps 75%.
 
+<div class="demo" data-demo="pca"></div>
+
 PCA ignores the target. The direction of greatest variance need not be the one that predicts renewal.
 
 ## The leak that ruins projects
@@ -155,6 +159,22 @@ from sklearn.preprocessing import RobustScaler
 from sklearn.linear_model import LogisticRegression
 model = make_pipeline(SimpleImputer(strategy="median"), RobustScaler(), LogisticRegression())
 ```
+
+## Key terms
+
+Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
+
+| Term | Meaning | Read more in |
+|---|---|---|
+| **Data mining** | The search through large amounts of data for patterns that hold up, were not already known, and can be acted on. | Han §1.2; Tan ch. 1; Delen ch. 2 |
+| **Knowledge discovery (KDD)** | The whole route from raw data to a usable conclusion: select, clean, transform, mine, then interpret. Mining is one stage of it. | Han §1.2; Tan ch. 1; Delen ch. 3 |
+| **Attribute** | One measured property of every object in a dataset; a column. Its type decides which operations on it make sense. | Han §2.1; Tan ch. 2 |
+| **Noise** | Random disturbance that moves a recorded value away from the true one. | Han §3.2; Tan ch. 2 |
+| **Outlier** | An object so unlike the rest that you suspect a different process produced it. | Han §12.1; Tan ch. 9 |
+| **Normalisation** | Re-expressing values on a common scale so that no column dominates just because of its units. | Han §3.5 |
+| **Discretisation** | Replacing a continuous value by the interval it falls in. | Han §3.5; Tan ch. 2 |
+| **Feature selection** | Keeping the columns that help and leaving out those that are irrelevant or repeat others. | Han §3.4; Tan ch. 2; James ch. 6 |
+| **Principal component** | A new axis, made by mixing the original columns, along which the data varies as much as possible while staying perpendicular to earlier components. | Han §3.4; James ch. 12 |
 
 ## Check yourself
 
@@ -190,4 +210,4 @@ E: The test set must be treated like future data. You can use what you learnt in
 2. An AI assistant fills all missing values with 0. For which columns in our data is that harmless, and for which is it a disaster?
 3. Would you rather have 1,000 clean rows or 100,000 dirty ones? What does it depend on?
 
-**Next:** [Assignment 1](/assignments/assignment-1-standard.md), or [Module 2](/modules/module-2.md).
+**Next:** [practice questions](/practice/module-1.md), [Assignment 1](/assignments/assignment-1-standard.md), or [Module 2](/modules/module-2.md).

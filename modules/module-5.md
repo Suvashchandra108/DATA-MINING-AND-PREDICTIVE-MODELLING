@@ -34,6 +34,8 @@ $$\text{tf-idf}(t,d)=\text{tf}(t,d)\times\ln\frac{N}{\text{df}(t)}$$
 
 In the second review *cold* outweighs *dosa*, as it should. (scikit-learn uses a smoothed formula and normalises each row, so its numbers differ.)
 
+<div class="demo" data-demo="tfidf"></div>
+
 Compare documents with cosine similarity, which ignores length. Bag of words forgets order, so add **n-grams**: the bigram "not good" keeps its meaning. **Embeddings** go further and place related words near each other.
 
 ### Sentiment analysis
@@ -50,6 +52,8 @@ Near things tend to be alike. This **spatial autocorrelation** breaks the assump
 
 - **Distance.** On a campus map in metres, use Euclidean distance. For latitude and longitude, use the haversine formula.
 - **DBSCAN** finds dense groups of any shape. Give it a radius $\varepsilon$ and a minimum count. A point with enough neighbours is a *core* point, one within reach of a core point is a *border* point, and the rest are *noise*. You need not choose $k$.
+<div class="demo" data-demo="dbscan"></div>
+
 - **Co-location** patterns are association rules for places: tea stalls near bus stops.
 
 Our pickups form three dense spots plus scattered noise. Drawing the average location would put a new kiosk where nobody goes.
@@ -119,6 +123,20 @@ AI assistants write fluent code and confident prose. Both can be wrong. Use this
 
 > **Rule for this course.** You may use AI tools. State which one and what for, and be ready to explain every line. Work you cannot explain earns no marks.
 
+## Key terms
+
+Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
+
+| Term | Meaning | Read more in |
+|---|---|---|
+| **Tokenisation** | Cutting text into the units, usually words, that will be counted. | Delen ch. 7 |
+| **TF-IDF** | A word's weight in a document: high when it is frequent there and rare in the rest of the collection. | Leskovec ch. 1; Delen ch. 7 |
+| **Sentiment analysis** | Estimating from text whether the writer's opinion is favourable or not. | Delen ch. 7 |
+| **DBSCAN** | Clustering that joins neighbouring crowded points and labels isolated ones as noise. | Han §10.4; Tan ch. 7 |
+| **Spatial and temporal mining** | Finding patterns that depend on where and when things happen. | Han §13.1 |
+| **k-anonymity** | Every combination of identifying attributes is shared by at least k people, so nobody stands alone. | Related reading: Han §13.4 (society and privacy) |
+| **Algorithmic bias** | Systematic error that disadvantages a group of people because of the data, the design or the use of a system. | Related reading: Han §13.4 |
+
 ## Check yourself
 
 ```quiz
@@ -153,4 +171,4 @@ E: ε is the privacy budget. Spending less of it protects people more.
 2. Translate "the food was okay okay" for a sentiment model. What label would you give it?
 3. Is a fair but less accurate model better? For whom?
 
-**Next:** [Assignment 5](/assignments/assignment-5-standard.md), then go [beyond the syllabus](/advanced/README.md).
+**Next:** [practice questions](/practice/module-5.md), [Assignment 5](/assignments/assignment-5-standard.md), then go [beyond the syllabus](/advanced/README.md).

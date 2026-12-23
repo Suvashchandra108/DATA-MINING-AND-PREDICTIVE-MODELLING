@@ -25,6 +25,37 @@
       }).join('') + '<p class="why" role="status" data-e="' + inline(q.e || '').replace(/"/g, '&quot;') + '"></p></fieldset>';
     }).join('') + '</div>';
   }
+  /* finished pages are remembered in this browser only */
+  function done(set) {
+    try {
+      if (set) localStorage.setItem('dmpm-done', JSON.stringify(set));
+      return JSON.parse(localStorage.getItem('dmpm-done') || '[]');
+    } catch (e) { return set || []; }
+  }
+  var TRACK = /^\/(foundations\/(?!README)|modules\/|practice\/module|assignments\/assignment-\d-standard)/;
+  function page() { return decodeURI(location.hash.replace(/^#/, '').split('?')[0]) || '/'; }
+  function ticks() {
+    var d = done();
+    document.querySelectorAll('.sidebar-nav a').forEach(function (a) { a.classList.toggle('done', d.indexOf((a.getAttribute('href') || '').replace(/^#/, '')) >= 0); });
+    var p = document.getElementById('progress'), total = 20;
+    if (p) p.innerHTML = '<p><b>' + d.length + ' of ' + total + '</b> foundation, module, practice and standard assignment pages finished.' + (d.length ? '' : ' Press “Mark as finished” at the end of a page to begin.') + '</p><div class="bar"><i style="width:' + Math.min(100, d.length / total * 100) + '%"></i></div>';
+  }
+  function tools() {
+    var s = document.querySelector('.markdown-section'), h = s && s.querySelector('h1'), p = page(), m = p.match(/^\/(foundations|modules|practice|assignments)\/([a-z0-9-]+)$/), html = '';
+    if (!h || s.querySelector('.tools')) return;
+    if (m) {
+      var file = m[1] === 'practice' ? 'practice-' + m[2] : m[2], n = m[1] === 'modules' && m[2].slice(-1);
+      html += '<a href="downloads/' + file + '.pdf" download>Download as PDF</a>' + (n ? '<a href="downloads/module-' + n + '-pack.zip" download>Everything for Module ' + n + ' (ZIP)</a>' : '');
+    }
+    if (m || /^\/(glossary|textbooks|syllabus|outcomes)$/.test(p)) html += '<button type="button" class="print">Print this page</button>';
+    if (html) { h.insertAdjacentHTML('afterend', '<div class="tools">' + html + '</div>'); s.querySelector('.print').onclick = function () { window.print(); }; }
+    if (TRACK.test(p)) {
+      s.insertAdjacentHTML('beforeend', '<button type="button" class="finish"></button>');
+      var b = s.querySelector('.finish'), show = function () { var on = done().indexOf(p) >= 0; b.textContent = on ? 'Finished. Undo?' : 'Mark as finished'; b.setAttribute('aria-pressed', on); ticks(); };
+      b.onclick = function () { var d = done(), i = d.indexOf(p); if (i < 0) d.push(p); else d.splice(i, 1); done(d); show(); }; show();
+    }
+    ticks(); setTimeout(ticks, 300);
+  }
   function plugin(hook) {
     hook.beforeEach(function (md) {
       store = [];
@@ -52,6 +83,7 @@
         var d = document.createElement('div'); d.className = 'scroll'; d.tabIndex = 0;
         t.parentNode.insertBefore(d, t); d.appendChild(t);
       });
+      tools();
       window.CourseDemos && window.CourseDemos.mount();
       document.body.classList.toggle('home', /^#\/(\?.*)?$|^$/.test(location.hash));
     });

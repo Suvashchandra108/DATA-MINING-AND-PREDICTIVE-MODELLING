@@ -137,5 +137,5 @@ window.CourseDemos = (function () {
     root.querySelectorAll('input').forEach(function (x) { x.oninput = draw; }); draw();
   };
 
-  return { mount: function () { document.querySelectorAll('.demo[data-demo]').forEach(function (n) { if (!n.dataset.on && D[n.dataset.demo]) { n.dataset.on = 1; D[n.dataset.demo](n); } }); } };
+  return { all: D, h: { rnd: rnd, normal: normal, el: el, dot: dot, line: line, path: path }, mount: function () { document.querySelectorAll('.demo[data-demo]').forEach(function (n) { if (!n.dataset.on && D[n.dataset.demo]) { n.dataset.on = 1; D[n.dataset.demo](n); } }); } };
 })();

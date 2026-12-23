@@ -16,6 +16,8 @@ Both are special cases of the Minkowski distance $\left(\sum|x_i-y_i|^p\right)^{
 
 **Worked example.** From $(1,2)$ to $(4,6)$: Euclidean $\sqrt{9+16}=5$; Manhattan $3+4=7$. As the crow flies, or along the streets.
 
+<div class="demo" data-demo="distance"></div>
+
 Euclidean distance squares differences, so one large gap dominates. Manhattan is steadier when there are outliers. Either way, **scale first**: on raw data, a ₹500 gap in spending drowns a gap of 10 visits.
 
 ### Sets
@@ -92,6 +94,8 @@ Twelve items give $2^{12}-1=4095$ possible itemsets. A supermarket with 10,000 i
 
 Now the rules. {vada} ⇒ {idli} has confidence $3/3=1.0$ and lift $1.0/0.8=1.25$. The reverse, {idli} ⇒ {vada}, has confidence $3/4=0.75$ and the *same* lift, $0.75/0.6=1.25$. Lift is symmetric; confidence is not.
 
+<div class="demo" data-demo="apriori"></div>
+
 ### Beyond Apriori
 
 **FP-growth** scans the data only twice and packs it into a prefix tree, so it needs no candidates. To report fewer itemsets, keep only the **maximal** ones (no frequent superset) or the **closed** ones (no superset with the same support). Closed sets lose no support information; maximal ones do.
@@ -124,6 +128,8 @@ $$\text{accuracy}=\frac{70}{100}\quad\text{precision}=\frac{30}{50}=0.60\quad\te
 
 For numeric targets use $\text{MAE}=\frac1n\sum|y-\hat y|$, RMSE (which punishes large errors more) and $R^2$.
 
+<div class="demo" data-demo="threshold"></div>
+
 ### Model selection
 
 Use three separate roles for data: **training** to fit, **validation** to choose, **test** to report, once. With little data use **k-fold cross-validation**: split into $k$ parts, train on $k-1$, validate on the one left out, rotate and average. Never shuffle a time series for this.
@@ -142,6 +148,23 @@ $$E[(y-\hat f)^2]=\text{bias}^2+\text{variance}+\text{irreducible noise}$$
 |---|---|---|
 | training and validation error both high | underfitting (high bias) | richer model, better features |
 | training error low, validation error high | overfitting (high variance) | more data, simpler model, regularisation |
+
+## Key terms
+
+Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
+
+| Term | Meaning | Read more in |
+|---|---|---|
+| **Dissimilarity** | A number that is zero for identical objects and grows as they differ. | Han §2.4; Tan ch. 2; Leskovec ch. 3 |
+| **Jaccard index** | For two sets, the number of shared elements divided by the number of different elements in both together. | Han §2.4; Leskovec ch. 3 |
+| **Itemset support** | The share of transactions that contain every item in the set. | Han §6.1; Tan ch. 5; Leskovec ch. 6 |
+| **Confidence** | Among transactions containing the left side of a rule, the share that also contain the right side. | Han §6.1; Tan ch. 5; Leskovec ch. 6 |
+| **Lift** | How many times more often two sides of a rule occur together than they would if they were independent. | Han §6.3; Tan ch. 5 |
+| **Apriori property** | No itemset can be more frequent than any of its subsets, so one rare subset rules out every larger set that contains it. | Han §6.2; Tan ch. 5; Leskovec ch. 6 |
+| **Sequential pattern** | An ordered list of itemsets that appears, in that order, in enough of the recorded sequences. | Tan ch. 6; Han §13.1 |
+| **Overfitting** | Learning the accidents of the training sample as if they were rules, so that performance falls on new data. | Tan ch. 3; James ch. 2; Han §8.5 |
+| **Bias–variance trade-off** | Simpler models miss real structure and flexible ones chase noise; reducing one error usually raises the other. | James ch. 2 |
+| **Cross-validation** | Repeatedly holding out a different part of the data for testing and averaging the results. | James ch. 5; Han §8.5 |
 
 ## Check yourself
 
@@ -177,4 +200,4 @@ E: The large gap means the model memorised the training data.
 2. Would lowering the minimum support always give better rules?
 3. An AI assistant reports "strong rule, confidence 88%". What two questions do you ask before believing it?
 
-**Next:** [Assignment 2](/assignments/assignment-2-standard.md), or [Module 3](/modules/module-3.md).
+**Next:** [practice questions](/practice/module-2.md), [Assignment 2](/assignments/assignment-2-standard.md), or [Module 3](/modules/module-3.md).

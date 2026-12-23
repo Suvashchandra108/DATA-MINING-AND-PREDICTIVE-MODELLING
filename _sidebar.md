@@ -2,6 +2,9 @@
   - [Home](/)
   - [Syllabus](/syllabus.md)
   - [Outcomes and NEP 2020](/outcomes.md)
+  - [Textbook guide](/textbooks.md)
+  - [Glossary](/glossary.md)
+  - [Downloads](/downloads.md)
   - [The canteen datasets](/datasets/README.md)
 - Foundations
   - [Am I ready?](/foundations/README.md)
@@ -16,7 +19,11 @@
   - [3. EDA and predictive modelling](/modules/module-3.md)
   - [4. Advanced predictive modelling](/modules/module-4.md)
   - [5. Applications and ethics](/modules/module-5.md)
+- See and try
+  - [Algorithm visualiser](/visualiser.md)
+  - [Data playground](/playground.md)
 - Practice
+  - [Practice questions](/practice/README.md)
   - [Lab notebooks](/labs/README.md)
   - [Assignments](/assignments/README.md)
   - [Beyond the syllabus](/advanced/README.md)

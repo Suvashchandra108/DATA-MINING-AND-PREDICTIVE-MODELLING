@@ -4,7 +4,9 @@ Every topic in this course answers a question that a campus canteen would actual
 
 <div class="demo" data-demo="rules"></div>
 
-You have just used association rule mining, the core of [Module 2](/modules/module-2.md).
+You have just used association rule mining, the core of [Module 2](/modules/module-2.md). There are eighteen more live demonstrations in the [algorithm visualiser](/visualiser.md), including one that sends the whole dataset through a pipeline.
+
+<div id="progress"></div>
 
 ## The five modules
 
@@ -21,7 +23,10 @@ You have just used association rule mining, the core of [Module 2](/modules/modu
 1. Take the ten-question check in [Am I ready?](/foundations/README.md). It tells you which foundation pages you can skip.
 2. Before class, read the module page and try its demonstration and quiz.
 3. In the lab, open the matching [notebook](/labs/README.md) in Google Colab. There is nothing to install.
-4. After class, do the standard assignment. If it felt comfortable, do the advanced one.
-5. When the syllabus is no longer enough, go [beyond it](/advanced/README.md).
+4. Test yourself with the [practice questions](/practice/README.md).
+5. After class, do the standard assignment. If it felt comfortable, do the advanced one.
+6. When the syllabus is no longer enough, go [beyond it](/advanced/README.md) or bring your own file to the [playground](/playground.md).
+
+No steady internet? [Download](/downloads.md) any module, or the whole course as one PDF.
 
 Found a mistake? Open an issue on the course's GitHub repository, or send a pull request with the fix.

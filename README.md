@@ -14,6 +14,10 @@ Five modules, five foundation pages, ten runnable labs and ten assignments, all 
 | `assignments/` | A standard and an advanced assignment for each module |
 | `advanced/` | Optional tracks beyond the syllabus |
 | `datasets/` | Synthetic data and the script that makes it |
+| `practice/` | Forty practice questions with answers |
+| `visualiser.md`, `playground.md` | Live demonstrations, and analysis of a visitor's own CSV |
+| `textbooks.md`, `glossary.md` | Chapter guide and key terms |
+| `downloads/` | PDFs and ZIP packs, made by `tools/build_downloads.py` |
 | `outcomes.md` | CO and PO links, and NEP 2020 alignment |
 
 ## For the instructor
@@ -32,6 +36,10 @@ Five modules, five foundation pages, ten runnable labs and ten assignments, all 
     - wrong answer
     E: Explanation shown after the right answer.
     ```
+
+**Refresh the downloads after editing.** The PDFs and ZIPs are copies, so they do not change by themselves. Run `pip install playwright && playwright install chromium`, then `python tools/build_downloads.py`, and commit the `downloads` folder. The "Print this page" button always uses the current text.
+
+**Demonstrations** are drawn by `assets/demos.js` and `assets/visuals.js`. Place one on any page with `<div class="demo" data-demo="pca"></div>`.
 
 **Preview on your computer:** `python -m http.server` in this folder, then open http://localhost:8000.
 

@@ -62,6 +62,8 @@ The agglomerative version starts with every point alone and keeps merging the tw
 
 **Worked example.** Points 1, 2, 6, 9 with single linkage: merge 1 and 2 at height 1, then 6 and 9 at height 3, then both groups at height 4.
 
+<div class="demo" data-demo="hclust"></div>
+
 It needs every pairwise distance, so memory grows as $n^2$. Fine for 600 students, impossible for 6 million.
 
 ## Outlier detection
@@ -79,6 +81,8 @@ A student with 2 visits a week and ₹4,000 of spending is ordinary on each axis
 ## Regression
 
 $$y=\beta_0+\beta_1x_1+\dots+\beta_px_p+\varepsilon\qquad \hat\beta=(X^\top X)^{-1}X^\top y$$
+
+<div class="demo" data-demo="descent"></div>
 
 After removing the five typing errors found in Module 1, visits alone explain spending well:
 
@@ -142,11 +146,29 @@ When the target is a category, we classify.
 - **Decision trees** ask the question that best reduces impurity, such as Gini $=1-\sum p_i^2$.
 - **Naive Bayes** applies Bayes' theorem as if features were independent.
 
+<div class="demo" data-demo="tree"></div>
+
 Always start with a baseline. About 60% of our students do not renew, so "nobody renews" is already about 60% accurate.
 
 ## Frequent patterns as exploration
 
 The rules of Module 2 are also an EDA tool. Turn numeric columns into bands and mine {hostel = yes, visits = high} ⇒ {renewed = yes}. This finds *combinations* that single-variable plots miss. Treat the results as ideas to test on new data, not as conclusions.
+
+## Key terms
+
+Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
+
+| Term | Meaning | Read more in |
+|---|---|---|
+| **Exploratory data analysis** | Summarising and plotting data to see its shape and problems before any formal model. | Han §2.2–2.3; Ratner |
+| **Cluster** | A group of objects closer to one another than to objects in other groups, found without using labels. | Han §10.1; Tan ch. 7; Leskovec ch. 7 |
+| **K-means** | A method that alternates between giving each point to its nearest centre and moving each centre to the average of its points. | Han §10.2; Tan ch. 7; James ch. 12 |
+| **Dendrogram** | A tree drawing of successive merges in which the height of each join shows how far apart the groups were. | Han §10.3; James ch. 12 |
+| **Linear regression** | Modelling a numeric target as a weighted sum of features plus an error, with weights chosen to minimise squared error. | James ch. 3 |
+| **Residual** | The observed value minus the value the model fitted. | James ch. 3 |
+| **Multicollinearity** | Features that nearly repeat one another, which makes their separate coefficients unstable. | James ch. 3 |
+| **ANOVA** | A test that compares variation between group means with variation inside the groups. | James ch. 3 (the F-statistic) |
+| **Classification** | Learning from labelled examples to assign a category to new ones. | Han §8.1; Tan ch. 3; James ch. 4 |
 
 ## Check yourself
 
@@ -182,4 +204,4 @@ E: ANOVA is a global test. A post-hoc test finds the pairs.
 2. Our regression has $R^2=0.92$. Name a decision it is good enough for, and one it is not.
 3. An AI-written report says "each visit *causes* ₹264 of extra spending". Rewrite the sentence correctly.
 
-**Next:** [Assignment 3](/assignments/assignment-3-standard.md), or [Module 4](/modules/module-4.md).
+**Next:** [practice questions](/practice/module-3.md), [Assignment 3](/assignments/assignment-3-standard.md), or [Module 4](/modules/module-4.md).

@@ -20,6 +20,8 @@ $$x^*=\frac{\mu_0+\mu_1}{2}-\frac{\sigma^2}{\mu_1-\mu_0}\ln\frac{\pi_1}{\pi_0}=7
 
 With equal priors it would be 7, the midpoint. Because renewers are rarer, the model asks for stronger evidence.
 
+<div class="demo" data-demo="boundary"></div>
+
 **Fisher's view.** LDA also finds the direction that pushes class means apart relative to the spread within them: $w\propto S_W^{-1}(\mu_1-\mu_0)$. With $K$ classes it gives at most $K-1$ directions. Unlike PCA, it uses the labels.
 
 | | LDA | QDA | Logistic regression |
@@ -37,6 +39,8 @@ $$y_t=\text{trend}+\text{seasonality}+\text{remainder}$$
 or as a product, when seasonal swings grow with the level.
 
 Our canteen averages 374 meals on Tuesdays and 228 on Sundays. That is a season of length 7. There is also a slow upward trend.
+
+<div class="demo" data-demo="season"></div>
 
 **Stationarity.** A (weakly) stationary series has constant mean and variance, and correlations that depend only on the gap between two points. AR and MA models assume it. To get there:
 
@@ -121,6 +125,8 @@ $$\min\sum_{(u,i)\in\text{known}}(r_{ui}-\mu-b_u-b_i-p_u^\top q_i)^2+\lambda(\lV
 
 Here $\mu$ is the global mean and $b_u$, $b_i$ capture generous students and popular dishes. With 200 students, 12 items and $k=2$, the taste vectors need $2(200+12)=424$ numbers in place of 2,400.
 
+<div class="demo" data-demo="factorise"></div>
+
 ## Recommendation systems
 
 **Content-based.** Recommend items like those the student enjoyed, using item features (spicy, drink, rice meal). It works for a brand-new item, but it can only offer more of the same.
@@ -143,6 +149,21 @@ Subtracting each person's mean matters: a 3 from a harsh critic may be praise.
 | Popularity bias | the rich get richer | add diversity on purpose |
 
 Evaluate predicted ratings with RMSE, and the recommended list with precision@k. The second is closer to what people experience.
+
+## Key terms
+
+Definitions here are written for this course. The last column says where the textbooks treat the same idea, so you can compare the wording. Full titles and editions are on the [textbook guide](/textbooks.md).
+
+| Term | Meaning | Read more in |
+|---|---|---|
+| **Discriminant analysis** | Classifying by modelling how each class is distributed and choosing the class that best accounts for the new point. | James ch. 4 |
+| **Stationarity** | A series behaves statistically the same whenever you look at it: steady mean, steady variance, and links that depend only on the time gap. | Hyndman ch. 9 |
+| **Autocorrelation** | The correlation of a series with a copy of itself shifted by a number of steps. | Hyndman ch. 9 |
+| **ARIMA model** | A forecast from past values (AR) and past errors (MA) after differencing the series (I) to remove drift. | Hyndman ch. 9 |
+| **Latent factor** | An unobserved cause inferred because it explains why several measured variables move together. | No chapter found in the listed books; ask your instructor |
+| **Matrix factorisation** | Approximating a large table by the product of two thin ones, giving every row and column a short numeric profile. | Leskovec ch. 9 and 11; James ch. 12 |
+| **Collaborative filtering** | Recommending from the behaviour of similar users or items, with no knowledge of what the items are. | Leskovec ch. 9 |
+| **Content-based filtering** | Recommending items whose features resemble those the user already liked. | Leskovec ch. 9 |
 
 ## Check yourself
 
@@ -178,4 +199,4 @@ E: It needs only the features of the dish. The others suffer from cold start.
 2. The recommender keeps showing fried snacks because they are rated highly. Whose job is it to object?
 3. An AI assistant shuffles a time series before cross-validation and reports an excellent score. Explain the error in two sentences.
 
-**Next:** [Assignment 4](/assignments/assignment-4-standard.md), or [Module 5](/modules/module-5.md).
+**Next:** [practice questions](/practice/module-4.md), [Assignment 4](/assignments/assignment-4-standard.md), or [Module 5](/modules/module-5.md).
